@@ -2,8 +2,8 @@
   "scholar_id": "N4NNsRMAAAAJ",
   "name": "Zichen Ding",
   "affiliation": "NaiveAI | Shanghai AI Laboratory | East China Normal University",
-  "citedby": 3728,
-  "citedby5y": 3716,
+  "citedby": 3843,
+  "citedby5y": 3831,
   "hindex": 14,
   "hindex5y": 14,
   "i10index": 16,
@@ -16,7 +16,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 2185
+      "num_citations": 2281
     },
     "N4NNsRMAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "N4NNsRMAAAAJ:UeHWp8X0CEIC",
@@ -25,7 +25,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 512
+      "num_citations": 522
     },
     "N4NNsRMAAAAJ:u5HHmVD_uO8C": {
       "author_pub_id": "N4NNsRMAAAAJ:u5HHmVD_uO8C",
@@ -34,7 +34,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 307
+      "num_citations": 308
     },
     "N4NNsRMAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "N4NNsRMAAAAJ:Y0pCki6q_DkC",
@@ -43,7 +43,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 209
+      "num_citations": 208
     },
     "N4NNsRMAAAAJ:WF5omc3nYNoC": {
       "author_pub_id": "N4NNsRMAAAAJ:WF5omc3nYNoC",
@@ -52,7 +52,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 86
+      "num_citations": 87
     },
     "N4NNsRMAAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "N4NNsRMAAAAJ:9yKSN-GCB0IC",
@@ -70,7 +70,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 69
+      "num_citations": 71
     },
     "N4NNsRMAAAAJ:ufrVoPGSRksC": {
       "author_pub_id": "N4NNsRMAAAAJ:ufrVoPGSRksC",
@@ -79,7 +79,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 61
+      "num_citations": 62
     },
     "N4NNsRMAAAAJ:MXK_kJrjxJIC": {
       "author_pub_id": "N4NNsRMAAAAJ:MXK_kJrjxJIC",
@@ -88,7 +88,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 33
+      "num_citations": 34
     },
     "N4NNsRMAAAAJ:mVmsd5A6BfQC": {
       "author_pub_id": "N4NNsRMAAAAJ:mVmsd5A6BfQC",
@@ -106,7 +106,16 @@
         "pub_year": "2026"
       },
       "filled": false,
-      "num_citations": 24
+      "num_citations": 25
+    },
+    "N4NNsRMAAAAJ:2osOgNQ5qMEC": {
+      "author_pub_id": "N4NNsRMAAAAJ:2osOgNQ5qMEC",
+      "bib": {
+        "title": "Relief: Reinforcement learning empowered graph feature prompt tuning",
+        "pub_year": "2024"
+      },
+      "filled": false,
+      "num_citations": 18
     },
     "N4NNsRMAAAAJ:L8Ckcad2t8MC": {
       "author_pub_id": "N4NNsRMAAAAJ:L8Ckcad2t8MC",
@@ -122,15 +131,6 @@
       "bib": {
         "title": "Breaking the Data Barrier--Building GUI Agents Through Task Generalization",
         "pub_year": "2025"
-      },
-      "filled": false,
-      "num_citations": 16
-    },
-    "N4NNsRMAAAAJ:2osOgNQ5qMEC": {
-      "author_pub_id": "N4NNsRMAAAAJ:2osOgNQ5qMEC",
-      "bib": {
-        "title": "Relief: Reinforcement learning empowered graph feature prompt tuning",
-        "pub_year": "2024"
       },
       "filled": false,
       "num_citations": 16
@@ -162,6 +162,15 @@
       "filled": false,
       "num_citations": 9
     },
+    "N4NNsRMAAAAJ:mB3voiENLucC": {
+      "author_pub_id": "N4NNsRMAAAAJ:mB3voiENLucC",
+      "bib": {
+        "title": "OS-Themis: A Scalable Critic Framework for Generalist GUI Rewards",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "num_citations": 9
+    },
     "N4NNsRMAAAAJ:7PzlFSSx8tAC": {
       "author_pub_id": "N4NNsRMAAAAJ:7PzlFSSx8tAC",
       "bib": {
@@ -179,15 +188,6 @@
       },
       "filled": false,
       "num_citations": 9
-    },
-    "N4NNsRMAAAAJ:mB3voiENLucC": {
-      "author_pub_id": "N4NNsRMAAAAJ:mB3voiENLucC",
-      "bib": {
-        "title": "OS-Themis: A Scalable Critic Framework for Generalist GUI Rewards",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 8
     },
     "N4NNsRMAAAAJ:4DMP91E08xMC": {
       "author_pub_id": "N4NNsRMAAAAJ:4DMP91E08xMC",
@@ -283,5 +283,5 @@
   "publications_complete": true,
   "source": "Google Scholar",
   "source_url": "https://scholar.google.com/citations?user=N4NNsRMAAAAJ&hl=en",
-  "updated": "2026-11-27T01:56:23+08:00"
+  "updated": "2026-12-02T13:06:12+08:00"
 }
