@@ -2,12 +2,12 @@
   "scholar_id": "N4NNsRMAAAAJ",
   "name": "Zichen Ding",
   "affiliation": "NaiveAI | Shanghai AI Laboratory | East China Normal University",
-  "citedby": 3843,
-  "citedby5y": 3831,
+  "citedby": 3845,
+  "citedby5y": 3833,
   "hindex": 14,
   "hindex5y": 14,
-  "i10index": 16,
-  "i10index5y": 16,
+  "i10index": 17,
+  "i10index5y": 17,
   "publications": {
     "N4NNsRMAAAAJ:roLk4NBRz8UC": {
       "author_pub_id": "N4NNsRMAAAAJ:roLk4NBRz8UC",
@@ -153,6 +153,15 @@
       "filled": false,
       "num_citations": 11
     },
+    "N4NNsRMAAAAJ:9ZlFYXVOiuMC": {
+      "author_pub_id": "N4NNsRMAAAAJ:9ZlFYXVOiuMC",
+      "bib": {
+        "title": "Grace: Reinforcement learning for grounded response and abstention under contextual evidence",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "num_citations": 11
+    },
     "N4NNsRMAAAAJ:bEWYMUwI8FkC": {
       "author_pub_id": "N4NNsRMAAAAJ:bEWYMUwI8FkC",
       "bib": {
@@ -175,15 +184,6 @@
       "author_pub_id": "N4NNsRMAAAAJ:7PzlFSSx8tAC",
       "bib": {
         "title": "Tide: Trajectory-based diagnostic evaluation of test-time improvement in llm agents",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 9
-    },
-    "N4NNsRMAAAAJ:9ZlFYXVOiuMC": {
-      "author_pub_id": "N4NNsRMAAAAJ:9ZlFYXVOiuMC",
-      "bib": {
-        "title": "Grace: Reinforcement learning for grounded response and abstention under contextual evidence",
         "pub_year": "2026"
       },
       "filled": false,
@@ -283,5 +283,5 @@
   "publications_complete": true,
   "source": "Google Scholar",
   "source_url": "https://scholar.google.com/citations?user=N4NNsRMAAAAJ&hl=en",
-  "updated": "2026-12-02T13:06:12+08:00"
+  "updated": "2026-12-03T17:32:21+08:00"
 }
