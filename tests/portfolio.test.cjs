@@ -406,11 +406,11 @@ test("homepage reading order leads with identity and recent updates, and preserv
       `Expected logo ${expected} to be present`,
     );
   }
-  const globe = s.$("#clstr_globe");
-  assert.ok(globe, "ClustrMaps visitor globe script should be present");
+  const globe = s.$("#mmvst_globe");
+  assert.ok(globe, "MapMyVisitors globe script should be present");
   assert.equal(
     globe.getAttribute("src"),
-    "https://clustrmaps.com/globe.js?d=C73LXGj9hHgRHh1tddEIc_z3OH7DwCLi_0X65fA9TeQ",
+    "https://mapmyvisitors.com/globe.js?d=C73LXGj9hHgRHh1tddEIc_z3OH7DwCLi_0X65fA9TeQ",
   );
   assert.equal(s.d.querySelectorAll(".honors-list li").length, 4);
   assert.ok(

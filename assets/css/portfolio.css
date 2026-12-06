@@ -1801,7 +1801,7 @@ summary:focus-visible {
   height: 14px;
 }
 
-/* Visitor globe (ClustrMaps) — explicit 200x200 box so WebGL globe.js sizes correctly on load. */
+/* Visitor globe (MapMyVisitors) — explicit 200px box so globe.js sizes accurately on load. */
 .visitor-section {
   display: flex;
   justify-content: center;
@@ -1810,9 +1810,8 @@ summary:focus-visible {
 
 .visitor-globe {
   width: 200px;
-  height: 200px;
+  min-height: 215px;
   max-width: 100%;
-  overflow: hidden;
   display: block;
   margin: 0 auto;
 }
