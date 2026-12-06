@@ -156,7 +156,9 @@
             .every((word) => blogSearchIndex.get(blog).includes(word))),
     );
     researchBlogs.forEach((blog) => {
-      blog.hidden = !matchingBlogs.includes(blog);
+      const visible = matchingBlogs.includes(blog);
+      blog.hidden = !visible;
+      if (visible) $("img", blog)?.setAttribute("loading", "eager");
     });
     matches.sort((a, b) => {
       if (sort.value === "oldest") return newestFirst(b, a);
@@ -178,7 +180,9 @@
     });
     matches.forEach((paper, index) => {
       paperList.append(paper);
-      paper.hidden = index >= limit;
+      const visible = index < limit;
+      paper.hidden = !visible;
+      if (visible) $("img", paper)?.setAttribute("loading", "eager");
     });
     $$(".paper-tab").forEach((button) => {
       const active =

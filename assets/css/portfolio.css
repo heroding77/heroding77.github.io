@@ -1179,8 +1179,11 @@ summary:focus-visible {
 .paper-authors strong,
 .full-authors strong {
   color: var(--ink);
-  font-weight: 630;
+  font-weight: 660;
   white-space: nowrap;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 42%, transparent);
+  text-underline-offset: 2.5px;
 }
 
 .author-list-link {
@@ -1229,10 +1232,64 @@ summary:focus-visible {
   font-weight: 500;
 }
 
-.distinction-badge {
-  font-size: 12px;
-  font-weight: 600;
-  color: var(--accent);
+/* Progressive honor hierarchy: Spotlight (subtle) < Oral (warm prominent) < Best Paper (rich gold seal) */
+.honor-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  border: 1px solid transparent;
+}
+
+.honor-icon {
+  width: 13px;
+  height: 13px;
+  stroke-width: 1.8;
+  flex-shrink: 0;
+}
+
+.honor-badge--spotlight {
+  background: #f1eefb;
+  color: #53408e;
+  border-color: #d9d1f2;
+  font-weight: 560;
+}
+
+.honor-badge--oral {
+  background: #fcebe0;
+  color: #a8430f;
+  border-color: #e6b99a;
+  font-weight: 630;
+}
+
+.honor-badge--best {
+  background: linear-gradient(135deg, #c28516, #a46809);
+  color: #fffdf7;
+  border-color: #935b05;
+  font-weight: 660;
+  box-shadow: 0 1px 2px rgba(164, 104, 9, 0.22);
+}
+
+[data-theme="dark"] .honor-badge--spotlight {
+  background: rgba(164, 146, 240, 0.14);
+  color: #c4b5fd;
+  border-color: rgba(164, 146, 240, 0.32);
+}
+
+[data-theme="dark"] .honor-badge--oral {
+  background: rgba(240, 142, 76, 0.2);
+  color: #f7b07c;
+  border-color: rgba(240, 142, 76, 0.44);
+}
+
+[data-theme="dark"] .honor-badge--best {
+  background: linear-gradient(135deg, #e5b342, #c99220);
+  color: #1c1405;
+  border-color: #f0ca6d;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 
 .ccf-badge {
@@ -1279,16 +1336,54 @@ summary:focus-visible {
   border-color: rgba(98, 194, 134, 0.32);
 }
 
+/* Lead authorship badges: First / Co-first / Corresponding author */
 .contribution-badge {
-  font-size: 12px;
-  color: var(--ink-soft);
-  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  font-weight: 620;
+  border: 1px solid transparent;
 }
 
-.award-badge {
-  font-size: 12px;
-  color: var(--accent);
-  font-weight: 500;
+.role-icon {
+  width: 12.5px;
+  height: 12.5px;
+  stroke-width: 1.8;
+  flex-shrink: 0;
+}
+
+.contribution-badge--first {
+  background: var(--ink);
+  color: var(--bg);
+  border-color: var(--ink);
+}
+
+.contribution-badge--cofirst {
+  background: #eaece9;
+  color: #1e242b;
+  border-color: #aeb6c0;
+}
+
+.contribution-badge--corresponding {
+  background: #e5f3f5;
+  color: #155c68;
+  border-color: #a9d3dc;
+}
+
+[data-theme="dark"] .contribution-badge--cofirst {
+  background: rgba(236, 235, 230, 0.13);
+  color: #f0efe9;
+  border-color: rgba(236, 235, 230, 0.34);
+}
+
+[data-theme="dark"] .contribution-badge--corresponding {
+  background: rgba(86, 200, 218, 0.15);
+  color: #82d7e5;
+  border-color: rgba(86, 200, 218, 0.36);
 }
 
 .paper-category {

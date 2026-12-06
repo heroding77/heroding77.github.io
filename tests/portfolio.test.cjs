@@ -594,6 +594,12 @@ test("all papers have figures, venue tiers reflect tracks, and contribution mark
   }
   assert.equal(s.$('#paper-9 .ccf-badge.ccf-b')?.textContent, 'CCF-B');
   assert.equal(s.$('#paper-23 .ccf-badge.ccf-a')?.textContent, 'CCF-A');
+  assert.equal(s.$('#paper-25 .honor-badge--spotlight use')?.getAttribute('href'), '#i-award-spotlight');
+  assert.equal(s.$('#paper-5 .honor-badge--oral use')?.getAttribute('href'), '#i-award-oral');
+  assert.equal(s.$('#paper-22 .honor-badge--oral use')?.getAttribute('href'), '#i-award-oral');
+  assert.equal(s.$('#paper-20 .honor-badge--best use')?.getAttribute('href'), '#i-award-best');
+  assert.equal(s.$('#paper-5 .contribution-badge--cofirst use')?.getAttribute('href'), '#i-role-first');
+  assert.equal(s.$('#paper-4 .contribution-badge--corresponding use')?.getAttribute('href'), '#i-role-corr');
   const longPaper = s.$('#paper-28 .paper-authors');
   assert.match(longPaper.textContent, /…/);
   assert.ok(longPaper.textContent.length < 400);
