@@ -589,9 +589,11 @@ test("all papers have figures, venue tiers reflect tracks, and contribution mark
     const mark = p.authors.includes('Zichen Ding*') ? '*' : p.authors.includes('Zichen Ding✉') ? '✉' : '';
     assert.equal(ownName, 'Zichen Ding' + mark);
     assert.equal(!!card.querySelector('.ccf-badge'), !!p.ccf);
-    if (p.ccf) assert.equal(p.track, 'conference');
-    if (p.track === 'findings' || p.track === 'workshop') assert.equal(p.ccf, undefined);
+    if (p.ccf) assert.ok(p.track === 'conference' || p.track === 'findings');
+    if (p.track === 'workshop') assert.equal(p.ccf, undefined);
   }
+  assert.equal(s.$('#paper-9 .ccf-badge.ccf-b')?.textContent, 'CCF-B');
+  assert.equal(s.$('#paper-23 .ccf-badge.ccf-a')?.textContent, 'CCF-A');
   const longPaper = s.$('#paper-28 .paper-authors');
   assert.match(longPaper.textContent, /…/);
   assert.ok(longPaper.textContent.length < 400);

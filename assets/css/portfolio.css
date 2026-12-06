@@ -1236,11 +1236,47 @@ summary:focus-visible {
 }
 
 .ccf-badge {
-  font: 500 10.5px/1.35 var(--mono);
-  padding: 1px 6px;
+  font: 600 10.5px/1.35 var(--mono);
+  padding: 1.5px 6px;
   border: 1px solid var(--line-strong);
   border-radius: 4px;
   color: var(--ink-soft);
+}
+
+.ccf-a {
+  background: #fbedec;
+  color: #9e2a2b;
+  border-color: #ecc6c5;
+}
+
+.ccf-b {
+  background: #fbf3de;
+  color: #8a5a0a;
+  border-color: #e6d19c;
+}
+
+.ccf-c {
+  background: #eaf4ee;
+  color: #256440;
+  border-color: #c1decb;
+}
+
+[data-theme="dark"] .ccf-a {
+  background: rgba(235, 114, 114, 0.14);
+  color: #f29b9b;
+  border-color: rgba(235, 114, 114, 0.32);
+}
+
+[data-theme="dark"] .ccf-b {
+  background: rgba(234, 186, 78, 0.14);
+  color: #ecc66e;
+  border-color: rgba(234, 186, 78, 0.32);
+}
+
+[data-theme="dark"] .ccf-c {
+  background: rgba(98, 194, 134, 0.14);
+  color: #82d4a0;
+  border-color: rgba(98, 194, 134, 0.32);
 }
 
 .contribution-badge {

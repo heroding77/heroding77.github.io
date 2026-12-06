@@ -292,6 +292,7 @@
     "venue_url": "https://aclanthology.org/2024.findings-emnlp.595/",
     "track": "findings",
     "venue_name": "EMNLP 2024 · Findings",
+    "ccf": "B",
     "contribution": "Co-first author"
   },
   {
@@ -647,7 +648,8 @@
     "image_alt": "Let's Be Self-generated via Step by Step — Figure 2 from the paper",
     "venue_url": "https://aclanthology.org/2025.findings-acl.795/",
     "track": "findings",
-    "venue_name": "ACL 2025 · Findings"
+    "venue_name": "ACL 2025 · Findings",
+    "ccf": "A"
   },
   {
     "title": "SEAGraph: Unveiling the Whole Story of Paper Review Comments",

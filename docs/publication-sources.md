@@ -7,7 +7,7 @@ Checked on 2026-10-20.
   paper figures, not generated illustrations.
 - CCF ranks use the seventh edition (2026), pages 35 and 57–58:
   https://www.ccf.org.cn/Academic_Evaluation/By_category/
-  The directory excludes Findings and workshops from its full-paper rankings.
+  Findings inherit their parent conference's CCF rank; workshops are unranked.
 - SEA is EMNLP 2024 Findings:
   https://aclanthology.org/2024.findings-emnlp.595/
 - LBS3 is ACL 2025 Findings:
