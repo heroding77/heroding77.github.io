@@ -412,6 +412,13 @@ test("homepage reading order leads with identity and recent updates, and preserv
     globe.getAttribute("src"),
     "https://clustrmaps.com/globe.js?d=C73LXGj9hHgRHh1tddEIc_z3OH7DwCLi_0X65fA9TeQ",
   );
+  assert.equal(s.d.querySelectorAll(".honors-list li").length, 4);
+  assert.ok(
+    [...s.d.querySelectorAll(".service-tags span")].some((el) =>
+      el.textContent.includes("IJCAI"),
+    ),
+    "Expected IJCAI '27 reviewing service to be listed",
+  );
 });
 
 test("copy reference uses the correct paper; clipboard failures clean up and report failure", async (t) => {

@@ -401,13 +401,17 @@
   );
   let scrollPending = false;
   const updateNav = () => {
-    const activeSection =
-      sections
-        .filter(
-          (section) =>
-            section.getBoundingClientRect().top <= window.innerHeight * 0.35,
-        )
-        .pop() || sections[0];
+    const atBottom =
+      root.scrollHeight > window.innerHeight &&
+      window.innerHeight + window.scrollY >= root.scrollHeight - 24;
+    const activeSection = atBottom
+      ? sections[sections.length - 1]
+      : sections
+          .filter(
+            (section) =>
+              section.getBoundingClientRect().top <= window.innerHeight * 0.35,
+          )
+          .pop() || sections[0];
     navLinks.forEach((link) => {
       const active = link.hash === `#${activeSection?.id}`;
       link.classList.toggle("active", active);

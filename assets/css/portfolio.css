@@ -1528,7 +1528,6 @@ summary:focus-visible {
 .empty-state {
   text-align: center;
   padding: 36px 16px;
-  border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
 
@@ -1604,34 +1603,41 @@ summary:focus-visible {
   align-items: start;
 }
 
-.honor-highlight {
+.honors-list {
+  list-style: none;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.honors-list li {
   display: grid;
-  grid-template-columns: 58px minmax(0, 1fr);
+  grid-template-columns: 62px minmax(0, 1fr);
   gap: 12px;
   align-items: baseline;
-  padding: 12px 0;
-  border-top: 1px solid var(--line);
+  padding: 10px 0;
   border-bottom: 1px solid var(--line);
 }
 
-.honor-highlight time {
-  font: 400 12.5px/1.5 var(--mono);
+.honors-list time {
+  font: 400 12px/1.5 var(--mono);
   font-variant-numeric: tabular-nums;
   color: var(--muted);
 }
 
-.honor-highlight strong {
+.honors-list strong {
   display: block;
-  font-size: 14.5px;
-  font-weight: 600;
+  font-size: 14px;
+  font-weight: 590;
+  line-height: 1.45;
   color: var(--ink);
 }
 
-.honor-highlight span {
+.honors-list span {
   display: block;
-  font-size: 13px;
+  font-size: 12.5px;
+  line-height: 1.5;
   color: var(--muted);
-  margin-top: 2px;
+  margin-top: 1px;
 }
 
 .background-details {
@@ -1795,33 +1801,20 @@ summary:focus-visible {
   height: 14px;
 }
 
-/* Visitor globe (ClustrMaps) — keeps 200px width for script sizing and collapses cleanly if blocked. */
+/* Visitor globe (ClustrMaps) — explicit 200x200 box so WebGL globe.js sizes correctly on load. */
 .visitor-section {
   display: flex;
   justify-content: center;
-  padding-block: 0;
-}
-
-.visitor-section:has(.visitor-globe > :not(script)) {
-  padding-block: 10px 32px;
+  padding-block: 12px 32px;
 }
 
 .visitor-globe {
   width: 200px;
-  max-width: 100%;
-  max-height: 200px;
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.visitor-globe:has(> :not(script)) {
   height: 200px;
-}
-
-.visitor-globe > * {
-  max-width: 100% !important;
+  max-width: 100%;
+  overflow: hidden;
+  display: block;
+  margin: 0 auto;
 }
 
 /* Footer */
