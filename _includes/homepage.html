@@ -1,138 +1,387 @@
-<section class="mast container" id="home" aria-labelledby="hero-title">
-  <div class="mast-main">
-    <div class="mast-identity">
-      <img class="mast-portrait" src="{{ '/images/previews/portrait.webp' | relative_url }}" alt="Portrait of Zichen Ding" width="88" height="100">
-      <div>
+<section class="profile-section container" id="about" aria-labelledby="hero-title">
+  <div class="profile-grid">
+    <div class="profile-main">
+      <div class="profile-heading">
+        <span class="profile-kicker">RESEARCH ENGINEER · SHANGHAI, CHINA</span>
         <h1 id="hero-title">{{ site.author.name | escape }} <span lang="zh">丁子晨</span></h1>
-        <p class="profile-role">Research Engineer at <a class="affiliation" href="https://naive.ai/en/">{% include company-logo.html company="naiveai" %} NaiveAI</a></p>
+        <p class="profile-role">Research Engineer at <a class="affiliation" href="https://naive.ai/en/" target="_blank" rel="noopener noreferrer">{% include company-logo.html company="naiveai" %}<span>NaiveAI</span></a></p>
         <div class="profile-links">
-          <a href="{{ site.author.googlescholar }}">Scholar ↗</a>
-          <a href="https://github.com/{{ site.author.github }}">GitHub ↗</a>
+          <a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Scholar ↗</a>
+          <a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
           <a href="mailto:{{ site.author.email }}">Email ↗</a>
         </div>
       </div>
+
+      <div class="profile-bio">
+        <p class="bio-lead">I’m a research engineer at <a href="https://naive.ai/en/" target="_blank" rel="noopener noreferrer" class="affiliation">{% include company-logo.html company="naiveai" %}<span>NaiveAI</span></a>, exploring how intelligent agents can interact with the digital world.</p>
+        <p>My work spans computer-using agents, recursive self-improvement, and multimodal intelligence. I’m interested in systems that connect understanding with useful action.</p>
+        <p>Previously, I worked with <a href="https://whai362.github.io/" target="_blank" rel="noopener noreferrer">Dr. Wenhai Wang</a> and <a href="https://lividwo.github.io/zywu.github.io/" target="_blank" rel="noopener noreferrer">Dr. Zhiyong Wu</a> at <a class="affiliation" href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">{% include company-logo.html company="shailab" %}<span>Shanghai AI Laboratory</span></a>.</p>
+        <p>My work connects how agents interact with computers, how we evaluate their actions, and how they learn from feedback.</p>
+        <div class="about-interests"><span>Computer use</span><span>Recursive self-improvement</span><span>Multimodal AI</span></div>
+      </div>
     </div>
-    <p class="mast-focus">Computer-using agents <span>&amp;</span><br class="small-break"> recursive self-improvement.</p>
-    <a class="mast-illustration" href="#agent-loop" aria-label="Explore the interactive computer-use agent loop" title="Explore the agent loop">
-    {% include agent-illustration.html %}
-    </a>
+
+    <div class="profile-portrait">
+      <img src="{{ '/images/previews/portrait.webp' | relative_url }}" alt="Portrait of Zichen Ding" width="600" height="800">
+    </div>
   </div>
-  <div class="work-picks" aria-label="Research highlights">
-    {% assign featured_ids = 'paper-5,paper-4' | split: ',' %}
-    {% for id in featured_ids %}
-      {% assign paper = site.data.publications | where: 'id', id | first %}
-      <a href="#{{ paper.id }}">
-        <img src="{{ paper.image | relative_url }}" width="56" height="42" alt="">
-        <div>
-          <strong>{{ paper.title | split: ':' | first | escape }}</strong>
-          <small><b>{{ paper.venue_name }}{% if paper.distinction %} {{ paper.distinction }}{% endif %}</b> · {{ paper.contribution }}</small>
+
+  <div class="focus-block" aria-labelledby="research-title">
+    <div class="focus-header">
+      <h2 class="sub-label" id="research-title">Research directions</h2>
+      <p class="focus-caption">Computer-using agents at the core. Research across the agent stack.</p>
+    </div>
+    <div class="focus-grid">
+      <a class="focus-item" href="#publications" data-research="gui">
+        <span class="focus-icon" aria-hidden="true"><svg class="icon"><use href="#i-dir-cua"/></svg></span>
+        <div class="focus-content">
+          <div class="focus-head"><h3>Computer-using agents</h3><span class="focus-arrow" aria-hidden="true">↗</span></div>
+          <p>Cross-platform data, agent training, reward models, and robust computer-use systems.</p>
+          <span class="focus-examples">OS-Helix · ScaleCUA · OS-Atlas</span>
         </div>
-        <i aria-hidden="true">↗</i>
       </a>
-    {% endfor %}
+      <a class="focus-item" href="#publications" data-research="science">
+        <span class="focus-icon" aria-hidden="true"><svg class="icon"><use href="#i-dir-rsi"/></svg></span>
+        <div class="focus-content">
+          <div class="focus-head"><h3>Recursive self-improvement</h3><span class="focus-arrow" aria-hidden="true">↗</span></div>
+          <p>Recursive self-improvement through automated evaluation, research workflows, and agent feedback.</p>
+          <span class="focus-examples">Naive-N0.5-Flash · ScienceBoard · SEA</span>
+        </div>
+      </a>
+      <a class="focus-item" href="#publications" data-research="language">
+        <span class="focus-icon" aria-hidden="true"><svg class="icon"><use href="#i-dir-reason"/></svg></span>
+        <div class="focus-content">
+          <div class="focus-head"><h3>Learning &amp; reasoning</h3><span class="focus-arrow" aria-hidden="true">↗</span></div>
+          <p>Prompt tuning, reinforcement learning, and training strategies for capable language agents.</p>
+          <span class="focus-examples">RELIEF · LBS3</span>
+        </div>
+      </a>
+      <a class="focus-item" href="#publications" data-research="multimodal">
+        <span class="focus-icon" aria-hidden="true"><svg class="icon"><use href="#i-dir-multi"/></svg></span>
+        <div class="focus-content">
+          <div class="focus-head"><h3>Multimodal intelligence</h3><span class="focus-arrow" aria-hidden="true">↗</span></div>
+          <p>Contributions to general and scientific multimodal models: InternVL3.5 and Intern-S1-Pro.</p>
+          <span class="focus-examples">InternVL3.5 · Intern-S1-Pro</span>
+        </div>
+      </a>
+    </div>
   </div>
 </section>
 
-<section class="publications-section section-pad container" id="publications" aria-labelledby="publications-title">
-  <div class="section-heading"><div><span class="eyebrow section-label">02 / SELECTED & RECENT WORK</span><h2 id="publications-title">Publications</h2></div><a class="scholar-summary" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer" data-scholar-id="{{ site.data.scholar.scholar_id }}" data-scholar-primary="{% if site.google_scholar_stats_use_cdn %}https://cdn.jsdelivr.net/gh/{{ site.repository }}@google-scholar-stats/gs_data.json{% else %}https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json{% endif %}" data-scholar-fallback="https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json"><span class="scholar-count"><strong id="total_cit">{{ site.data.scholar.citedby }}</strong> citations <svg class="icon"><use href="#i-external"/></svg></span><span class="scholar-source">Google Scholar · updated <time id="scholar-updated" datetime="{{ site.data.scholar.updated | slice: 0, 10 }}">{{ site.data.scholar.updated | slice: 0, 10 }}</time></span></a></div>
-  <div class="publication-toolbar"><div class="paper-tabs" role="group" aria-label="Publication collection"><button class="paper-tab active" data-collection="selected" aria-pressed="true">Selected <span>{{ site.data.publications | where: 'selected', true | size }}</span></button><button class="paper-tab" data-collection="all" aria-pressed="false">All publications <span>{{ site.data.publications | size }}</span></button></div><div class="publication-tools"><label class="search-field"><svg class="icon"><use href="#i-search"/></svg><span class="sr-only">Search publications by title, author, venue, or year</span><input id="paper-search" type="search" placeholder="Search papers…" autocomplete="off"><kbd>/</kbd></label><label class="sr-only" for="paper-sort">Sort publications</label><select id="paper-sort"><option value="newest">Newest first</option><option value="accepted">Accepted first</option><option value="oldest">Oldest first</option></select>
-    <button class="filter-switch" aria-expanded="false" aria-controls="topic-panel">
-      <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><path d="M2 6h6m4 0h6M2 14h10m4 0h2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="14" r="2"/></svg>
-      <span>Topics</span>
-    </button>
-  </div></div>
-  <div class="publication-filters" id="topic-panel" hidden role="group" aria-label="Research topic"><button class="topic-chip active" data-topic="all" aria-pressed="true">All topics</button><button class="topic-chip" data-topic="gui" aria-pressed="false">Computer use</button><button class="topic-chip" data-topic="science" aria-pressed="false">RSI</button><button class="topic-chip" data-topic="language" aria-pressed="false">Learning & reasoning</button><button class="topic-chip" data-topic="multimodal" aria-pressed="false">Multimodal</button><div class="publication-results"><span class="result-count" role="status" aria-live="polite"></span><button class="show-all-papers" hidden>Show all</button></div></div>
+<section class="page-section container" id="news" aria-labelledby="news-title">
+  <div class="section-head">
+    <h2 id="news-title">Recent news</h2>
+    <p class="section-note">New releases, accepted papers, and moments along the way.</p>
+  </div>
+  <div class="news-feed">
+    {% for item in site.data.news %}
+    <div class="news-item" {% if forloop.index > 5 %}data-older-news hidden{% endif %}>
+      <time datetime="{{ item.date | replace: '.', '-' }}">{{ item.date }}</time>
+      <div class="news-body">{{ item.body }}</div>
+    </div>
+    {% endfor %}
+  </div>
+  <button class="news-toggle" type="button" aria-expanded="false">View the archive <span>+ {{ site.data.news.size | minus: 5 }} updates</span></button>
+</section>
+
+<section class="page-section container" id="experience" aria-labelledby="experience-title">
+  <div class="section-head">
+    <h2 id="experience-title">Experience &amp; education</h2>
+  </div>
+
+  <div class="timeline-group">
+    <h3 class="sub-label">Research experience</h3>
+    <div class="timeline-list">
+      <div class="timeline-entry">
+        <div class="institution-logo institution-logo--naiveai">
+          <img src="{{ '/images/logos/naiveai.svg' | relative_url }}" alt="NaiveAI logo" width="44" height="44" loading="lazy">
+        </div>
+        <div class="institution-content">
+          <div class="institution-topline">
+            <h4><a href="https://naive.ai/en/" target="_blank" rel="noopener noreferrer">NaiveAI&nbsp;↗</a></h4>
+            <span class="current-tag">Current</span>
+          </div>
+          <div class="role-row">
+            <span class="institution-role">Research Engineer</span>
+            <time>2026.03 — Present</time>
+          </div>
+          <p class="institution-description">Intelligent agents &amp; recursive self-improvement</p>
+        </div>
+      </div>
+
+      <div class="timeline-entry">
+        <div class="institution-logo institution-logo--shailab">
+          <img src="{{ '/images/logos/shailab-logo.svg' | relative_url }}" alt="Shanghai AI Laboratory logo" width="44" height="44" loading="lazy">
+        </div>
+        <div class="institution-content">
+          <div class="institution-topline">
+            <h4><a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">Shanghai AI Laboratory&nbsp;↗</a></h4>
+          </div>
+          <div class="role-row">
+            <span class="institution-role">Research Engineer · InternVL Group</span>
+            <time>2025.06 — 2026.02</time>
+          </div>
+          <div class="role-row">
+            <span class="institution-role">Research Intern · InternVL Group</span>
+            <time>2025.02 — 2025.06</time>
+          </div>
+          <div class="role-row">
+            <span class="institution-role">Research Intern · NLP Group</span>
+            <time>2023.11 — 2025.01</time>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="timeline-group">
+    <h3 class="sub-label">Education</h3>
+    <div class="timeline-list">
+      <div class="timeline-entry">
+        <div class="institution-logo institution-logo--ecnu">
+          <img src="{{ '/images/logos/ECNU-logo.svg.png' | relative_url }}" alt="East China Normal University logo" width="44" height="44" loading="lazy">
+        </div>
+        <div class="institution-content">
+          <div class="institution-topline">
+            <h4><a href="https://www.ecnu.edu.cn/" target="_blank" rel="noopener noreferrer">East China Normal University&nbsp;↗</a></h4>
+          </div>
+          <div class="role-row">
+            <span class="institution-role">M.Eng. · Data Science and Engineering</span>
+            <time>2022.09 — 2025.06</time>
+          </div>
+          <p class="institution-description">Advised by <a href="https://scholar.google.com/citations?user=vwI3qB0AAAAJ" target="_blank" rel="noopener noreferrer">Prof. Ming Gao</a> and <a href="https://lixiang3776.github.io/" target="_blank" rel="noopener noreferrer">Prof. Xiang Li</a> · X101 Lab</p>
+          <span class="admission-note">Admission via recommendation</span>
+        </div>
+      </div>
+
+      <div class="timeline-entry">
+        <div class="institution-logo institution-logo--dlut">
+          <img src="{{ '/images/logos/dlut-identity.png' | relative_url }}" alt="Dalian University of Technology logo" width="585" height="601" loading="lazy">
+        </div>
+        <div class="institution-content">
+          <div class="institution-topline">
+            <h4><a href="https://www.dlut.edu.cn/" target="_blank" rel="noopener noreferrer">Dalian University of Technology&nbsp;↗</a></h4>
+          </div>
+          <div class="role-row">
+            <span class="institution-role">B.Eng. · Software Engineering</span>
+            <time>2018.09 — 2022.06</time>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="page-section container" id="publications" aria-labelledby="publications-title">
+  <div class="section-head section-head--split">
+    <div>
+      <h2 id="publications-title">Publications</h2>
+      <p class="publication-intro"><a href="#publications" data-selected-link><strong>{{ site.data.publications | where: 'selected', true | size }} selected papers</strong></a> · {{ site.data.publications | where: 'contribution', 'Co-first author' | size }} co-first · {{ site.data.publications | where: 'contribution', 'Corresponding author' | size }} corresponding · {{ site.data.publications.size }} publications in total</p>
+    </div>
+    <a class="scholar-summary" href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer" data-scholar-id="{{ site.data.scholar.scholar_id }}" data-scholar-primary="{% if site.google_scholar_stats_use_cdn %}https://cdn.jsdelivr.net/gh/{{ site.repository }}@google-scholar-stats/gs_data.json{% else %}https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json{% endif %}" data-scholar-fallback="https://raw.githubusercontent.com/{{ site.repository }}/google-scholar-stats/gs_data.json">
+      <span class="scholar-count"><strong id="total_cit">{{ site.data.scholar.citedby }}</strong> citations ↗</span>
+      <span class="scholar-source">Google Scholar · updated <time id="scholar-updated" datetime="{{ site.data.scholar.updated | slice: 0, 10 }}">{{ site.data.scholar.updated | slice: 0, 10 }}</time></span>
+    </a>
+  </div>
+
+  <div class="publication-toolbar">
+    <div class="paper-tabs" role="group" aria-label="Publication collection">
+      <button class="paper-tab active" type="button" data-collection="selected" aria-pressed="true">Selected <span>{{ site.data.publications | where: 'selected', true | size }}</span></button>
+      <button class="paper-tab" type="button" data-collection="all" aria-pressed="false">All publications <span>{{ site.data.publications | size }}</span></button>
+    </div>
+    <div class="publication-tools">
+      <label class="search-field">
+        <svg class="icon"><use href="#i-search"/></svg>
+        <span class="sr-only">Search publications by title, author, venue, or year</span>
+        <input id="paper-search" type="search" placeholder="Search papers…" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <label class="sr-only" for="paper-sort">Sort publications</label>
+      <select id="paper-sort">
+        <option value="newest">Newest first</option>
+        <option value="accepted">Accepted first</option>
+        <option value="oldest">Oldest first</option>
+      </select>
+      <button class="filter-switch" type="button" aria-expanded="false" aria-controls="topic-panel">
+        <span>Topics</span>
+      </button>
+    </div>
+  </div>
+
+  <div class="publication-filters" id="topic-panel" hidden role="group" aria-label="Research topic">
+    <button class="topic-chip active" type="button" data-topic="all" aria-pressed="true">All topics</button>
+    <button class="topic-chip" type="button" data-topic="gui" aria-pressed="false">Computer use</button>
+    <button class="topic-chip" type="button" data-topic="science" aria-pressed="false">RSI</button>
+    <button class="topic-chip" type="button" data-topic="language" aria-pressed="false">Learning &amp; reasoning</button>
+    <button class="topic-chip" type="button" data-topic="multimodal" aria-pressed="false">Multimodal</button>
+    <div class="publication-results">
+      <span class="result-count" role="status" aria-live="polite"></span>
+      <button class="show-all-papers" type="button" hidden>Show all</button>
+    </div>
+  </div>
+
   <div class="paper-list">
     {% for paper in site.data.publications %}
-    {% assign author_token = site.author.name %}{% assign starred_author = site.author.name | append: '*' %}{% assign corresponding_author = site.author.name | append: '✉' %}{% if paper.authors contains starred_author %}{% assign author_token = starred_author %}{% elsif paper.authors contains corresponding_author %}{% assign author_token = corresponding_author %}{% endif %}{% capture author_highlight %}<strong>{{ author_token }}</strong>{% endcapture %}
-    <article class="paper-card {% unless paper.image %}paper-card-compact{% endunless %}" data-selected="{{ paper.selected }}" data-category="{{ paper.category }}" data-year="{{ paper.year }}" data-track="{{ paper.track }}" data-order="{{ forloop.index }}" style="--paper-order: {{ forloop.index }}" id="{{ paper.id }}">
-      {% if paper.image %}<a class="paper-image" href="{{ paper.image | relative_url }}" target="_blank" rel="noopener noreferrer" data-paper-url="{{ paper.url }}" data-figure-title="{{ paper.title | escape }}" aria-label="Enlarge figure: {{ paper.title | escape }}"><img src="{{ paper.image | relative_url }}" alt="{% if paper.image_alt %}{{ paper.image_alt | escape }}{% else %}{{ paper.title | split: ':' | first | escape }} research overview{% endif %}" loading="lazy" width="560" height="330"><span class="image-open" aria-hidden="true">⤢</span></a>{% endif %}
-      <div class="paper-body"><div class="paper-meta"><span class="venue venue--{{ paper.track }}">{{ paper.venue_name }}</span>{% if paper.ccf %}<span class="ccf-badge ccf-{{ paper.ccf | downcase }}" title="CCF recommended conference · 2026 directory">CCF-{{ paper.ccf }}</span>{% endif %}{% if paper.distinction %}<span class="distinction-badge">{{ paper.distinction }}</span>{% endif %}{% if paper.contribution %}<span class="contribution-badge">{{ paper.contribution }}</span>{% endif %}<span class="paper-category">{% case paper.category %}{% when 'gui' %}Computer use{% when 'science' %}RSI{% when 'language' %}Learning & reasoning{% when 'multimodal' %}Multimodal{% endcase %}</span>{% if paper.title contains 'OS-Sentinel' %}<span class="award-badge">Best Paper · AIWILD @ ICLR 2026</span>{% endif %}{% if paper.note %}<span class="award-badge">{{ paper.note }}</span>{% endif %}</div><h3><a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h3>
-      <p class="paper-authors">{{ paper.authors_short | default: paper.authors | escape | replace: author_token, author_highlight }}{% if paper.authors_short %} <a class="author-list-link" href="{{ paper.authors_url }}" target="_blank" rel="noopener noreferrer" aria-label="View all {{ paper.author_count }} authors for {{ paper.title | escape }}">{{ paper.author_count }} authors ↗</a>{% endif %}</p>
-      {% if paper.summary.size > 0 %}<p class="paper-summary">{{ paper.summary | first }}</p>{% endif %}
-      <div class="paper-bottom"><div class="paper-links">{% for link in paper.links %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} <svg class="icon"><use href="#i-external"/></svg></a>{% endfor %}{% if paper.title contains 'Automated Peer Reviewing' %}<a href="https://www.bilibili.com/video/BV1EFCZY3E5j/" target="_blank" rel="noopener noreferrer">Talk ↗</a>{% endif %}</div><details class="paper-details"><summary>Details <span>+</span></summary><div class="paper-details-content"><p class="full-authors">{{ paper.authors | escape | replace: author_token, author_highlight }}</p>{% for point in paper.summary %}<p>{{ point }}</p>{% endfor %}{% if paper.authors contains '*' or paper.authors contains '✉' %}<p class="contribution-note">* Equal contribution &nbsp; ✉ Corresponding author</p>{% endif %}<button class="copy-citation" data-citation="{{ paper.authors | escape }}. {{ paper.title | escape }}. {{ paper.venue | escape }}{% assign paper_year = paper.year | append: '' %}{% unless paper.venue contains paper_year %}, {{ paper.year }}{% endunless %}. {{ paper.url | escape }}"><svg class="icon"><use href="#i-copy"/></svg> Copy reference</button></div></details></div>
+    {% assign author_token = site.author.name %}
+    {% assign starred_author = site.author.name | append: '*' %}
+    {% assign corresponding_author = site.author.name | append: '✉' %}
+    {% if paper.authors contains starred_author %}
+      {% assign author_token = starred_author %}
+    {% elsif paper.authors contains corresponding_author %}
+      {% assign author_token = corresponding_author %}
+    {% endif %}
+    {% capture author_highlight %}<strong>{{ author_token }}</strong>{% endcapture %}
+    <article class="paper-card {% unless paper.image %}paper-card-compact{% endunless %}" data-selected="{{ paper.selected }}" data-category="{{ paper.category }}" data-year="{{ paper.year }}" data-track="{{ paper.track }}" data-order="{{ forloop.index }}" id="{{ paper.id }}">
+      {% if paper.image %}
+      <a class="paper-image" href="{{ paper.image | relative_url }}" target="_blank" rel="noopener noreferrer" data-paper-url="{{ paper.url }}" data-figure-title="{{ paper.title | escape }}" aria-label="Enlarge figure: {{ paper.title | escape }}">
+        <img src="{{ paper.image | relative_url }}" alt="{% if paper.image_alt %}{{ paper.image_alt | escape }}{% else %}{{ paper.title | split: ':' | first | escape }} research overview{% endif %}" loading="lazy" width="560" height="330">
+        <span class="image-open" aria-hidden="true">⤢</span>
+      </a>
+      {% endif %}
+      <div class="paper-body">
+        <h3><a href="{{ paper.url }}" target="_blank" rel="noopener noreferrer">{{ paper.title }}</a></h3>
+        <p class="paper-authors">{{ paper.authors_short | default: paper.authors | escape | replace: author_token, author_highlight }}{% if paper.authors_short %} <a class="author-list-link" href="{{ paper.authors_url }}" target="_blank" rel="noopener noreferrer" aria-label="View all {{ paper.author_count }} authors for {{ paper.title | escape }}">{{ paper.author_count }} authors ↗</a>{% endif %}</p>
+        <div class="paper-meta">
+          <span class="venue venue--{{ paper.track }}">{{ paper.venue_name }}</span>
+          {% if paper.distinction %}<span class="distinction-badge">{{ paper.distinction }}</span>{% endif %}
+          {% if paper.ccf %}<span class="ccf-badge ccf-{{ paper.ccf | downcase }}" title="CCF recommended conference · 2026 directory">CCF-{{ paper.ccf }}</span>{% endif %}
+          {% if paper.contribution %}<span class="contribution-badge">{{ paper.contribution }}</span>{% endif %}
+          {% if paper.title contains 'OS-Sentinel' %}<span class="award-badge">Best Paper · AIWILD @ ICLR 2026</span>{% endif %}
+          {% if paper.note %}<span class="award-badge">{{ paper.note }}</span>{% endif %}
+          <span class="paper-category">{% case paper.category %}{% when 'gui' %}Computer use{% when 'science' %}RSI{% when 'language' %}Learning &amp; reasoning{% when 'multimodal' %}Multimodal{% endcase %}</span>
+        </div>
+        {% if paper.summary.size > 0 %}<p class="paper-summary">{{ paper.summary | first }}</p>{% endif %}
+        <div class="paper-bottom">
+          <div class="paper-links">
+            {% for link in paper.links %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label }} ↗</a>{% endfor %}
+            {% if paper.title contains 'Automated Peer Reviewing' %}<a href="https://www.bilibili.com/video/BV1EFCZY3E5j/" target="_blank" rel="noopener noreferrer">Talk ↗</a>{% endif %}
+          </div>
+          <details class="paper-details">
+            <summary>Details <span>+</span></summary>
+            <div class="paper-details-content">
+              <p class="full-authors">{{ paper.authors | escape | replace: author_token, author_highlight }}</p>
+              {% for point in paper.summary %}<p>{{ point }}</p>{% endfor %}
+              {% if paper.authors contains '*' or paper.authors contains '✉' %}<p class="contribution-note">* Equal contribution &nbsp; ✉ Corresponding author</p>{% endif %}
+              <button class="copy-citation" type="button" data-citation="{{ paper.authors | escape }}. {{ paper.title | escape }}. {{ paper.venue | escape }}{% assign paper_year = paper.year | append: '' %}{% unless paper.venue contains paper_year %}, {{ paper.year }}{% endunless %}. {{ paper.url | escape }}"><svg class="icon"><use href="#i-copy"/></svg> Copy reference</button>
+            </div>
+          </details>
+        </div>
       </div>
     </article>
     {% endfor %}
   </div>
-  <p class="ranking-note">Conference rankings follow the <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/" target="_blank" rel="noopener noreferrer">CCF 2026 directory ↗</a>.</p>
-  <div class="empty-state" hidden><span>↳</span><h3>No papers found.</h3><p>Try another title, author, year, or research topic.</p><button class="button reset-filters">Reset filters</button></div>
-  <div class="papers-footer"><p class="papers-note">* Equal contribution &nbsp; ✉ Corresponding author</p><button class="button button-outline load-papers" hidden>Show more publications <span>↓</span></button></div>
+
   {% for blog in site.data.research_blogs %}
   <article class="research-blog" data-category="{{ blog.category }}" hidden>
-    <a class="paper-image" href="{{ blog.image | relative_url }}" target="_blank" rel="noopener noreferrer" data-paper-url="{{ blog.url }}" data-figure-title="{{ blog.title | escape }}" data-figure-kind="blog" aria-label="Enlarge figure: {{ blog.title | escape }}"><img src="{{ blog.image | relative_url }}" alt="{{ blog.image_alt | escape }}" loading="lazy" width="1299" height="898"><span class="image-open" aria-hidden="true">⤢</span></a>
-    <div class="paper-body"><div class="paper-meta"><span class="venue venue--blog">Research Blog</span><span class="paper-category">RSI</span><time datetime="{{ blog.date }}">{{ blog.date | date: '%b %d, %Y' }}</time></div><h3><a href="{{ blog.url }}" target="_blank" rel="noopener noreferrer">{{ blog.title | escape }}</a></h3><p class="blog-byline">{{ blog.author }}</p><p class="paper-summary">{{ blog.summary }}</p><div class="paper-links"><a href="{{ blog.url }}" target="_blank" rel="noopener noreferrer">Read blog <svg class="icon"><use href="#i-external"/></svg></a></div></div>
+    <a class="paper-image" href="{{ blog.image | relative_url }}" target="_blank" rel="noopener noreferrer" data-paper-url="{{ blog.url }}" data-figure-title="{{ blog.title | escape }}" data-figure-kind="blog" aria-label="Enlarge figure: {{ blog.title | escape }}">
+      <img src="{{ blog.image | relative_url }}" alt="{{ blog.image_alt | escape }}" loading="lazy" width="1299" height="898">
+      <span class="image-open" aria-hidden="true">⤢</span>
+    </a>
+    <div class="paper-body">
+      <h3><a href="{{ blog.url }}" target="_blank" rel="noopener noreferrer">{{ blog.title | escape }}</a></h3>
+      <p class="blog-byline">{{ blog.author }} · <time datetime="{{ blog.date }}">{{ blog.date | date: '%b %d, %Y' }}</time></p>
+      <div class="paper-meta">
+        <span class="venue venue--blog">Research Blog</span>
+        <span class="paper-category">RSI</span>
+      </div>
+      <p class="paper-summary">{{ blog.summary }}</p>
+      <div class="paper-links">
+        <a href="{{ blog.url }}" target="_blank" rel="noopener noreferrer">Read blog ↗</a>
+      </div>
+    </div>
   </article>
   {% endfor %}
+
+  <div class="empty-state" hidden>
+    <h3>No papers found.</h3>
+    <p>Try another title, author, year, or research topic.</p>
+    <button class="button-reset reset-filters" type="button">Reset filters</button>
+  </div>
+
+  <div class="papers-footer">
+    <div class="papers-notes">
+      <p class="papers-note">* Equal contribution &nbsp; ✉ Corresponding author</p>
+      <p class="ranking-note">Conference rankings follow the <a href="https://www.ccf.org.cn/Academic_Evaluation/By_category/" target="_blank" rel="noopener noreferrer">CCF 2026 directory ↗</a>.</p>
+    </div>
+    <button class="load-papers" type="button" hidden>Show more publications <span>↓</span></button>
+  </div>
 </section>
 
-<section class="research-section section-pad" id="research" aria-labelledby="research-title"><div class="container">
-  <div class="section-heading"><div><span class="eyebrow section-label">01 / RESEARCH DIRECTIONS</span><h2 id="research-title">Research directions</h2></div><p>Computer-using agents at the core.<br>Research across the agent stack.</p></div>
-  <div class="research-grid">
-    <a class="research-card" href="#publications" data-research="gui"><div class="research-card-top"><span class="research-glyph">⌘</span><svg class="icon"><use href="#i-external"/></svg></div><h3>Computer-using agents</h3><p>Cross-platform data, agent training, reward models, and robust computer-use systems.</p><div class="research-tags">OS-Helix <span>·</span> ScaleCUA <span>·</span> OS-Atlas</div><span class="research-index">01</span></a>
-    <a class="research-card" href="#publications" data-research="science"><div class="research-card-top"><span class="research-glyph">✳</span><svg class="icon"><use href="#i-external"/></svg></div><h3>Recursive self-improvement</h3><p>Recursive self-improvement through automated evaluation, research workflows, and agent feedback.</p><div class="research-tags">Naive-N0.5-Flash <span>·</span> ScienceBoard <span>·</span> SEA</div><span class="research-index">02</span></a>
-    <a class="research-card" href="#publications" data-research="language"><div class="research-card-top"><span class="research-glyph">↳</span><svg class="icon"><use href="#i-external"/></svg></div><h3>Learning & reasoning</h3><p>Prompt tuning, reinforcement learning, and training strategies for capable language agents.</p><div class="research-tags">RELIEF <span>·</span> LBS3</div><span class="research-index">03</span></a>
-    <a class="research-card" href="#publications" data-research="multimodal"><div class="research-card-top"><span class="research-glyph">◉</span><svg class="icon"><use href="#i-external"/></svg></div><h3>Multimodal intelligence</h3><p>Contributions to general and scientific multimodal models: InternVL3.5 and Intern-S1-Pro.</p><div class="research-tags">InternVL3.5 <span>·</span> Intern-S1-Pro</div><span class="research-index">04</span></a>
+<section class="page-section container" id="honors" aria-labelledby="honors-title">
+  <div class="section-head">
+    <h2 id="honors-title">Honors &amp; awards</h2>
   </div>
-  <details class="explore-demo" id="agent-loop"><summary>Explore the agent loop</summary><div class="agent-visual" data-stage="0">
-    <div class="visual-topline"><span><span class="tiny-cross">+</span> THE AGENT LOOP</span><span class="live-indicator">INTERACTIVE</span></div>
-    <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
-    <div class="visual-coordinate coord-one" aria-hidden="true">x: 128 / y: 064</div>
-    <div class="demo-window">
-      <div class="window-bar"><div class="window-dots"><i></i><i></i><i></i></div><span>workspace / research</span><svg class="icon"><use href="#i-code"/></svg></div>
-      <div class="demo-workspace"><div class="workspace-sidebar" aria-hidden="true"><b>⌘</b><span class="sidebar-line active"></span><span class="sidebar-line"></span><span class="sidebar-line"></span><span class="sidebar-line"></span></div><div class="workspace-content"><div class="workspace-heading"><span>Research workspace</span><span class="workspace-count">3 files</span></div><div class="demo-file"><span class="file-icon">↗</span><div><b>Observations</b><span>Read the environment</span></div><span class="file-state">01</span></div><div class="demo-file"><span class="file-icon">⌘</span><div><b>Plan of action</b><span>Connect the next steps</span></div><span class="file-state">02</span></div><div class="demo-file"><span class="file-icon">✓</span><div><b>Results</b><span>Act, evaluate, improve</span></div><span class="file-state">03</span></div><div class="demo-cursor" aria-hidden="true"><svg viewBox="0 0 24 28"><path d="M2 2 20 15l-8 1-4 8Z" fill="currentColor" stroke="#fff" stroke-width="1.5"/></svg><span>agent</span></div></div></div>
-    </div>
-    <div class="agent-terminal"><span class="terminal-label"><span class="status-dot"></span> agent.py</span><code><span class="code-muted">agent.</span><span id="demo-method">observe</span><span class="code-muted">(</span><span id="demo-argument">environment</span><span class="code-muted">)</span><span class="terminal-caret">▌</span></code><span id="demo-output">Reading the screen & available tools…</span></div>
-    <div class="visual-bottom"><span>UNDERSTAND → DECIDE → DO</span><span class="visual-star" aria-hidden="true">✳</span></div>
-    <div class="loop-controls" role="group" aria-label="Explore the agent loop"><button class="loop-step active" data-step="0" aria-pressed="true"><span>01</span> Observe</button><button class="loop-step" data-step="1" aria-pressed="false"><span>02</span> Reason</button><button class="loop-step" data-step="2" aria-pressed="false"><span>03</span> Act</button><button class="loop-play" aria-label="Pause animation" title="Pause animation">Ⅱ</button></div>
-  </div></details><p class="research-note">Explore a direction to see the corresponding publications.</p>
-</div></section>
 
-<section class="news-section section-pad" id="news" aria-labelledby="news-title"><div class="container news-layout"><div class="news-intro"><span class="eyebrow section-label">03 / FIELD NOTES</span><h2 id="news-title">Recent news</h2><p>New releases, accepted papers,<br>and moments along the way.</p><span class="news-decor" aria-hidden="true">↗</span></div><div class="news-feed">{% for item in site.data.news %}<div class="news-item" {% if forloop.index > 5 %}data-older-news hidden{% endif %}><time datetime="{{ item.date | replace: '.', '-' }}">{{ item.date }}</time><div>{{ item.body }}</div></div>{% endfor %}<button class="news-toggle text-link" aria-expanded="false">View the archive <span>+ {{ site.data.news.size | minus: 5 }} updates</span></button></div></div></section>
+  <div class="honors-grid">
+    <div class="honors-block">
+      <div class="honor-highlight">
+        <time>2025</time>
+        <div>
+          <strong>Outstanding Master’s Thesis Award</strong>
+          <span>East China Normal University</span>
+        </div>
+      </div>
 
-<section class="about-section section-pad container" id="about" aria-labelledby="about-title">
-  <div class="section-heading"><div><span class="eyebrow section-label">04 / A LITTLE BACKGROUND</span><h2 id="about-title">About & experience</h2></div></div>
-  <div class="about-resume">
-    <div class="about-identity">
-      <div class="portrait-wrap"><img src="{{ '/images/previews/portrait.webp' | relative_url }}" alt="Portrait of Zichen Ding" loading="lazy" width="600" height="800"></div>
-      <div class="identity-name">Zichen Ding <span>丁子晨</span></div>
-      <div class="profile-socials"><a href="https://github.com/{{ site.author.github }}" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="{{ site.author.googlescholar }}" target="_blank" rel="noopener noreferrer">Scholar ↗</a><a href="mailto:{{ site.author.email }}">Email ↗</a></div>
+      <details class="background-details">
+        <summary>More honors &amp; competitions <span>+</span></summary>
+        <ul>
+          <li><time>2025.04</time><span>Outstanding Graduate · East China Normal University</span></li>
+          <li><time>2022.06</time><span>Outstanding Graduate · Dalian University of Technology</span></li>
+          <li><time>2018–21</time><span>Outstanding Student · Dalian University of Technology</span></li>
+          <li><time>2021.01</time><span>First Place · IBM Modern Architecture Technology Elite Contest, China</span></li>
+          <li><time>2021.01</time><span>Fifth Place · Microsoft Imagine Cup, China</span></li>
+          <li><time>2021.06</time><span>First Prize · National MathorCup College Mathematical Modeling Challenge</span></li>
+          <li><time>2021.07</time><span>Second Prize · National China Collegiate Computer Design Contest</span></li>
+          <li><time>2021.03</time><span>Bronze Medal · National College Algorithm Design and Programming Challenge</span></li>
+        </ul>
+      </details>
+
+      <details class="background-details">
+        <summary>Scholarships <span>+</span></summary>
+        <ul>
+          <li><time>2022–25</time><span>Graduate Academic Scholarship · ECNU</span></li>
+          <li><time>2018–22</time><span>Academic Excellence Scholarship · DUT</span></li>
+          <li><time>2019–21</time><span>Science and Technology Innovation Scholarship · DUT</span></li>
+          <li><time>2021.11</time><span>Panasonic Scholarship · DUT</span></li>
+        </ul>
+      </details>
     </div>
-    <div class="about-resume-content">
-    <div class="about-introduction">
-      <span class="eyebrow about-kicker">RESEARCH ENGINEER · SHANGHAI, CHINA</span>
-      <p class="about-lead">I’m a research engineer at <a href="https://naive.ai/en/" target="_blank" rel="noopener noreferrer" class="affiliation">{% include company-logo.html company="naiveai" %}<span>NaiveAI</span></a>, exploring how intelligent agents can interact with the digital world.</p>
-      <p>My work spans computer-using agents, recursive self-improvement, and multimodal intelligence. I’m interested in systems that connect understanding with useful action.</p>
-      <p>Previously, I worked with <a href="https://whai362.github.io/" target="_blank" rel="noopener noreferrer">Dr. Wenhai Wang</a> and <a href="https://lividwo.github.io/zywu.github.io/" target="_blank" rel="noopener noreferrer">Dr. Zhiyong Wu</a> at <a class="affiliation" href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">{% include company-logo.html company="shailab" %}<span>Shanghai AI Laboratory</span></a>.</p>
-      <p>My work connects how agents interact with computers, how we evaluate their actions, and how they learn from feedback.</p>
-      <div class="about-interests"><span>Computer use</span><span>Recursive self-improvement</span><span>Multimodal AI</span></div>
-    </div>
-  <div class="background-columns">
-    <div class="background-group"><h3 class="background-heading"><span>01</span> Research experience</h3>
-      <div class="background-card current-position">
-        <div class="institution-logo institution-logo--naiveai"><img src="{{ '/images/logos/naiveai.svg' | relative_url }}" alt="NaiveAI logo" width="56" height="56" loading="lazy"></div>
-        <div class="institution-content"><div class="institution-topline"><h4><a href="https://naive.ai/en/" target="_blank" rel="noopener noreferrer">NaiveAI&nbsp;↗</a></h4><span class="current-badge">Current</span></div><div class="appointment"><p class="institution-role">Research Engineer</p><time>2026.03 — Present</time></div><p class="institution-description">Intelligent agents & recursive self-improvement</p></div>
+
+    <div class="service-block">
+      <h3 class="sub-label">Giving back to research</h3>
+      <p class="service-lead">I serve as a reviewer / program committee member for:</p>
+      <div class="service-tags">
+        <span>ICLR ’26 ’27</span>
+        <span>WWW ’27</span>
+        <span>NeurIPS ’26</span>
+        <span>ECCV ’26</span>
+        <span>ACL ’25 ’26</span>
+        <span>EMNLP ’26</span>
+        <span>COLM ’25</span>
+        <span>SIGKDD ’25</span>
+        <span>SIGIR ’25</span>
       </div>
-      <div class="background-card">
-        <div class="institution-logo institution-logo--shailab"><img src="{{ '/images/logos/shailab-logo.svg' | relative_url }}" alt="Shanghai AI Laboratory logo" width="56" height="56" loading="lazy"></div>
-        <div class="institution-content"><h4><a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer">Shanghai AI Laboratory&nbsp;↗</a></h4><div class="appointment"><p class="institution-role">Research Engineer · InternVL Group</p><time>2025.06 — 2026.02</time></div><div class="appointment"><p class="institution-role">Research Intern · InternVL Group</p><time>2025.02 — 2025.06</time></div><div class="appointment"><p class="institution-role">Research Intern · NLP Group</p><time>2023.11 — 2025.01</time></div></div>
-      </div>
-    </div>
-    <div class="background-group"><h3 class="background-heading"><span>02</span> Education</h3>
-      <div class="background-card">
-        <div class="institution-logo"><img src="{{ '/images/logos/ECNU-logo.svg.png' | relative_url }}" alt="East China Normal University logo" width="56" height="56" loading="lazy"></div>
-        <div class="institution-content"><h4><a href="https://www.ecnu.edu.cn/" target="_blank" rel="noopener noreferrer">East China Normal University&nbsp;↗</a></h4><p class="institution-role">M.Eng. · Data Science and Engineering</p><time>2022.09 — 2025.06</time><p class="institution-description">Advised by <a href="https://scholar.google.com/citations?user=vwI3qB0AAAAJ" target="_blank" rel="noopener noreferrer">Prof. Ming Gao</a> and <a href="https://lixiang3776.github.io/" target="_blank" rel="noopener noreferrer">Prof. Xiang Li</a> · X101 Lab</p><span class="admission-note">Admission via recommendation</span></div>
-      </div>
-      <div class="background-card">
-        <div class="institution-logo institution-logo--dlut"><img src="{{ '/images/logos/dlut-identity.png' | relative_url }}" alt="Dalian University of Technology logo" width="585" height="601" loading="lazy"></div>
-        <div class="institution-content"><h4><a href="https://www.dlut.edu.cn/" target="_blank" rel="noopener noreferrer">Dalian University of Technology&nbsp;↗</a></h4><p class="institution-role">B.Eng. · Software Engineering</p><time>2018.09 — 2022.06</time></div>
-      </div>
+      <p class="journal-note">Journals: ACL Rolling Review (ARR) · Frontiers of Computer Science (FCS)</p>
     </div>
   </div>
-    </div>
-  </div>
-  <p class="publication-intro"><a href="#publications" data-selected-link><strong>{{ site.data.publications | where: 'selected', true | size }} selected papers</strong></a> · {{ site.data.publications | where: 'contribution', 'Co-first author' | size }} co-first · {{ site.data.publications | where: 'contribution', 'Corresponding author' | size }} corresponding · {{ site.data.publications.size }} publications in total</p>
-  <div class="recognition-grid"><div><h3 class="mini-heading">HONORS & AWARDS</h3><div class="honor-highlight"><span>2025</span><p>Outstanding Master’s Thesis Award<small>East China Normal University</small></p><span class="honor-star">✳</span></div><details class="background-details"><summary>More honors & competitions <span>+</span></summary><ul><li><time>2025.04</time> Outstanding Graduate · East China Normal University</li><li><time>2022.06</time> Outstanding Graduate · Dalian University of Technology</li><li><time>2018–21</time> Outstanding Student · Dalian University of Technology</li><li><time>2021.01</time> First Place · IBM Modern Architecture Technology Elite Contest, China</li><li><time>2021.01</time> Fifth Place · Microsoft Imagine Cup, China</li><li><time>2021.06</time> First Prize · National MathorCup College Mathematical Modeling Challenge</li><li><time>2021.07</time> Second Prize · National China Collegiate Computer Design Contest</li><li><time>2021.03</time> Bronze Medal · National College Algorithm Design and Programming Challenge</li></ul></details><details class="background-details"><summary>Scholarships <span>+</span></summary><ul><li><time>2022–25</time> Graduate Academic Scholarship · ECNU</li><li><time>2018–22</time> Academic Excellence Scholarship · DUT</li><li><time>2019–21</time> Science and Technology Innovation Scholarship · DUT</li><li><time>2021.11</time> Panasonic Scholarship · DUT</li></ul></details></div><div class="service-block"><h3 class="mini-heading">GIVING BACK TO RESEARCH</h3><p>I serve as a reviewer / program committee member for:</p><div class="service-tags"><span>ICLR ’26 ’27</span><span>WWW ’27</span><span>NeurIPS ’26</span><span>ECCV ’26</span><span>ACL ’25 ’26</span><span>EMNLP ’26</span><span>COLM ’25</span><span>SIGKDD ’25</span><span>SIGIR ’25</span></div><p class="journal-note">Journals: ACL Rolling Review (ARR) · Frontiers of Computer Science (FCS)</p></div></div>
 </section>
 
-<section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="container contact-inner"><div><span class="eyebrow">ALWAYS CURIOUS. ALWAYS BUILDING.</span><h2 id="contact-title">Get in touch</h2><p>Let’s talk agents, ideas, and what comes next.</p></div><div class="contact-actions"><a class="button button-contact" href="mailto:{{ site.author.email }}">Say hello <svg class="icon"><use href="#i-external"/></svg></a><button class="email-copy" data-email="{{ site.author.email }}"><span>{{ site.author.email }}</span><svg class="icon"><use href="#i-copy"/></svg></button><noscript><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></noscript></div><span class="contact-asterisk" aria-hidden="true">✳</span></div></section>
+<section class="page-section contact-section container" id="contact" aria-labelledby="contact-title">
+  <div class="contact-inner">
+    <div>
+      <h2 id="contact-title">Get in touch</h2>
+      <p>Let’s talk agents, ideas, and what comes next.</p>
+    </div>
+    <div class="contact-actions">
+      <a class="contact-primary" href="mailto:{{ site.author.email }}">Say hello ↗</a>
+      <button class="email-copy" type="button" data-email="{{ site.author.email }}"><span>{{ site.author.email }}</span><svg class="icon"><use href="#i-copy"/></svg></button>
+      <noscript><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="visitor-section container" aria-label="Visitor globe">
+  <div class="visitor-globe">
+    <script type="text/javascript" id="clstr_globe" src="https://clustrmaps.com/globe.js?d=C73LXGj9hHgRHh1tddEIc_z3OH7DwCLi_0X65fA9TeQ"></script>
+  </div>
+</section>

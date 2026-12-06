@@ -11,47 +11,73 @@
   <meta property="og:description" content="{{ site.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/images/person.jpg' | absolute_url }}">
-  <meta name="theme-color" content="#f7f7f2">
+  <meta name="theme-color" content="#f8f7f3">
   {% include favicons.html %}
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.data.assets.css }}">
   <script>(() => { let theme; try { theme = localStorage.getItem('zd-theme'); } catch (_) {} document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); })();</script>
-  <noscript><style>.research-blog[hidden]{display:grid!important}[data-older-news][hidden]{display:grid!important}.news-toggle,.publication-toolbar,.publication-filters,.loop-controls,.theme-toggle,.menu-toggle,.copy-citation,.email-copy,.research-note{display:none!important}@media(max-width:640px){.site-header{position:static}.mobile-nav[hidden]{display:flex!important;flex-wrap:wrap;gap:4px;padding:8px 14px}.mobile-nav a{padding:6px;font-size:11px}}</style></noscript>
+  <noscript><style>.research-blog[hidden]{display:grid!important}[data-older-news][hidden]{display:grid!important}.news-toggle,.publication-toolbar,.publication-filters,.theme-toggle,.menu-toggle,.copy-citation,.email-copy{display:none!important}@media(max-width:640px){.site-header{position:static}.mobile-nav[hidden]{display:flex!important;flex-wrap:wrap;gap:6px;padding:8px 18px}.mobile-nav a{padding:4px 6px;font-size:12px}}</style></noscript>
   <script src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.data.assets.js }}" defer></script>
   {% include analytics.html %}
 </head>
 <body>
   <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
-    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
-    <symbol id="i-external" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
     <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></symbol>
     <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></symbol>
     <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></symbol>
-    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-dir-cua" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2.2"/><path d="M3 8.2h18"/><path d="M13 11.2 19.8 14l-2.9 1-1 2.9-2.9-6.7Z" fill="currentColor" fill-opacity="0.18"/></symbol>
+    <symbol id="i-dir-rsi" viewBox="0 0 24 24"><path d="M19.2 10.6A7.3 7.3 0 0 0 6.6 6.7"/><path d="M16.4 10.6h2.9V7.7"/><path d="M4.8 13.4a7.3 7.3 0 0 0 12.6 3.9"/><path d="M7.6 13.4H4.7v2.9"/><path d="m12 9.4 2 2.6-2 2.6-2-2.6Z" fill="currentColor" fill-opacity="0.18"/></symbol>
+    <symbol id="i-dir-reason" viewBox="0 0 24 24"><path d="M7.2 12h2.2c1.2 0 1.4-4.8 2.8-4.8h.6M9.4 12c1.2 0 1.4 4.8 2.8 4.8h.6M16.5 7.2c1.1 0 1.3 4.8 2.2 4.8M16.5 16.8c1.1 0 1.3-4.8 2.2-4.8"/><circle cx="5.2" cy="12" r="2"/><circle cx="14.6" cy="7.2" r="1.9"/><circle cx="14.6" cy="16.8" r="1.9"/><circle cx="19.8" cy="12" r="2" fill="currentColor" fill-opacity="0.18"/></symbol>
+    <symbol id="i-dir-multi" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="7.6" height="7.6" rx="1.8"/><circle cx="7" cy="7" r="1.6" fill="currentColor" fill-opacity="0.22"/><rect x="13.2" y="3.2" width="7.6" height="7.6" rx="1.8"/><path d="M15.4 6.1h3.2M15.4 8.2h2.2"/><rect x="3.2" y="13.2" width="7.6" height="7.6" rx="1.8"/><path d="m5 17.8 1.3-2 1.3 2.4 1.2-1.4"/><rect x="13.2" y="13.2" width="7.6" height="7.6" rx="1.8" fill="currentColor" fill-opacity="0.16"/><path d="M17 15.2v3.6M15.2 17h3.6"/></symbol>
   </defs></svg>
   <a class="skip-link" href="#main">Skip to content</a>
-  <div class="reading-progress" aria-hidden="true"></div>
   <header class="site-header">
-    <div class="header-inner">
-      <a class="wordmark" href="#home" aria-label="heroding77 — Zichen Ding, home">{% include brand-mark.html %}<span>heroding<span class="wordmark-number">77</span></span></a>
-      <nav class="desktop-nav" aria-label="Main navigation">
-        <a href="#home">Overview</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#news">News</a><a href="#about">About</a>
-      </nav>
-      <div class="header-actions">
-        <button class="icon-button theme-toggle" aria-label="Switch to dark theme" title="Toggle color theme"><svg class="icon theme-moon"><use href="#i-moon"/></svg><svg class="icon theme-sun"><use href="#i-sun"/></svg></button>
-        <a class="header-contact" href="#contact">Contact <svg class="icon"><use href="#i-external"/></svg></a>
-        <button class="icon-button menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><svg class="icon"><use href="#i-menu"/></svg></button>
+    <div class="header-inner container">
+      <a class="wordmark" href="#about" aria-label="heroding77 — Zichen Ding, home">{% include brand-mark.html %}<span>heroding<span class="wordmark-number">77</span></span></a>
+      <div class="header-right">
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#honors">Honors</a>
+        </nav>
+        <div class="header-actions">
+          <button class="icon-button theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle color theme">
+            <svg class="icon theme-moon"><use href="#i-moon"/></svg>
+            <svg class="icon theme-sun"><use href="#i-sun"/></svg>
+          </button>
+          <button class="icon-button menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation">
+            <svg class="icon"><use href="#i-menu"/></svg>
+          </button>
+        </div>
       </div>
     </div>
-    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden><a href="#home">Overview</a><a href="#publications">Publications</a><a href="#research">Research</a><a href="#news">News</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <a href="#about">About</a>
+      <a href="#news">News</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#honors">Honors</a>
+      <a href="#contact">Contact</a>
+    </nav>
   </header>
   <main id="main" tabindex="-1">{{ content }}</main>
-  <footer class="site-footer container"><a class="wordmark" href="#home" aria-label="heroding77, back to home">{% include brand-mark.html %}<span>heroding<span class="wordmark-number">77</span></span></a><p>© {{ site.time | date: '%Y' }} Zichen Ding <span>·</span> Built with curiosity.</p><a href="#home">Back to top ↑</a></footer>
-  <dialog class="figure-dialog" aria-labelledby="figure-dialog-title"><div class="figure-dialog-bar"><h2 id="figure-dialog-title"></h2><button class="figure-close" aria-label="Close figure preview">Close ×</button></div><div class="figure-canvas"><img class="figure-full" alt=""></div><a class="figure-paper-link" target="_blank" rel="noopener noreferrer">Read the paper ↗</a></dialog>
+  <footer class="site-footer container">
+    <a class="wordmark wordmark--footer" href="#about" aria-label="heroding77, back to home">{% include brand-mark.html %}<span>heroding<span class="wordmark-number">77</span></span></a>
+    <p>© {{ site.time | date: '%Y' }} Zichen Ding <span>·</span> Built with curiosity.</p>
+    <a href="#about">Back to top ↑</a>
+  </footer>
+  <dialog class="figure-dialog" aria-labelledby="figure-dialog-title">
+    <div class="figure-dialog-bar">
+      <h2 id="figure-dialog-title"></h2>
+      <button class="figure-close" type="button" aria-label="Close figure preview">Close ×</button>
+    </div>
+    <div class="figure-canvas"><img class="figure-full" alt=""></div>
+    <a class="figure-paper-link" target="_blank" rel="noopener noreferrer">Read the paper ↗</a>
+  </dialog>
   <div class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

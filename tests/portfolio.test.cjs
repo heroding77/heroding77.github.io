@@ -374,28 +374,44 @@ test("reduced motion and unavailable observers do not disable filtering or hide 
   const s = setup(t, { reduced: true, noObserver: true });
   assert.equal(s.intervals.size, 0);
   assert.equal(s.d.querySelectorAll(".reveal-ready").length, 0);
-  s.click('[data-step="2"]');
-  assert.equal(s.$("#demo-method").textContent, "act");
-  assert.equal(s.$(".loop-play").getAttribute("aria-label"), "Play animation");
   s.search("ScienceBoard");
   assert.deepEqual(s.ids(), ["paper-22"]);
 });
 
-test("agent autoplay advances, pauses on selection, and honors a new reduced-motion preference", (t) => {
+test("homepage reading order leads with identity and recent updates, and preserves all logos", (t) => {
   const s = setup(t);
-  assert.equal(s.intervals.size, 0);
-  s.click(".mast-illustration");
-  assert.equal(s.$("#agent-loop").open, true);
-  s.$("#agent-loop").dispatchEvent(new s.w.Event("toggle"));
-  assert.equal(s.intervals.size, 1);
-  [...s.intervals.values()][0]();
-  assert.equal(s.$("#demo-method").textContent, "reason");
-  s.click('[data-step="0"]');
-  assert.equal(s.intervals.size, 0);
-  s.click(".loop-play");
-  assert.equal(s.intervals.size, 1);
-  s.media.get("(prefers-reduced-motion: reduce)").emit(true);
-  assert.equal(s.intervals.size, 0);
+  const sectionIds = [...s.d.querySelectorAll("main > section[id]")].map(
+    (section) => section.id,
+  );
+  assert.deepEqual(sectionIds, [
+    "about",
+    "news",
+    "experience",
+    "publications",
+    "honors",
+    "contact",
+  ]);
+  assert.equal(s.d.querySelectorAll("#agent-loop, .mast-illustration").length, 0);
+  const logoSrcs = [...s.d.querySelectorAll('img[src*="/images/logos/"]')].map(
+    (img) => img.getAttribute("src"),
+  );
+  for (const expected of [
+    "naiveai.svg",
+    "shailab-logo.svg",
+    "ECNU-logo.svg.png",
+    "dlut-identity.png",
+  ]) {
+    assert.ok(
+      logoSrcs.some((src) => src.endsWith(expected)),
+      `Expected logo ${expected} to be present`,
+    );
+  }
+  const globe = s.$("#clstr_globe");
+  assert.ok(globe, "ClustrMaps visitor globe script should be present");
+  assert.equal(
+    globe.getAttribute("src"),
+    "https://clustrmaps.com/globe.js?d=C73LXGj9hHgRHh1tddEIc_z3OH7DwCLi_0X65fA9TeQ",
+  );
 });
 
 test("copy reference uses the correct paper; clipboard failures clean up and report failure", async (t) => {
@@ -422,26 +438,20 @@ test("copy reference uses the correct paper; clipboard failures clean up and rep
   }
 });
 
-test("navigation highlighting follows source order, and progress reacts to document resizing", (t) => {
+test("navigation highlighting follows the reading order", (t) => {
   const s = setup(t);
-  Object.defineProperty(s.w, "scrollY", { value: 3000, writable: true });
-  s.w.dispatchEvent(new s.w.Event("scroll"));
-  assert.equal(s.$(".desktop-nav [aria-current]").hash, "#news");
-  s.w.scrollY = 4000;
+  Object.defineProperty(s.w, "scrollY", { value: 0, writable: true });
   s.w.dispatchEvent(new s.w.Event("scroll"));
   assert.equal(s.$(".desktop-nav [aria-current]").hash, "#about");
-  Object.defineProperty(s.d.documentElement, "scrollHeight", {
-    value: 7000,
-    configurable: true,
-  });
-  s.resize();
-  const before = parseFloat(s.$(".reading-progress").style.width);
-  Object.defineProperty(s.d.documentElement, "scrollHeight", {
-    value: 9000,
-    configurable: true,
-  });
-  s.resize();
-  assert.ok(parseFloat(s.$(".reading-progress").style.width) < before);
+  s.w.scrollY = 1000;
+  s.w.dispatchEvent(new s.w.Event("scroll"));
+  assert.equal(s.$(".desktop-nav [aria-current]").hash, "#news");
+  s.w.scrollY = 3000;
+  s.w.dispatchEvent(new s.w.Event("scroll"));
+  assert.equal(s.$(".desktop-nav [aria-current]").hash, "#publications");
+  s.w.scrollY = 4000;
+  s.w.dispatchEvent(new s.w.Event("scroll"));
+  assert.equal(s.$(".desktop-nav [aria-current]").hash, "#honors");
 });
 
 test("Scholar keeps the dated snapshot offline and falls back from CDN to the original raw endpoint", async (t) => {
@@ -762,10 +772,11 @@ test('topic disclosure follows a research shortcut and can reopen the topic list
   assert.equal(panel.hidden, true);
 });
 
-test('choosing the same featured paper restores it after a search', t => {
-  const s = setup(t, { hash: '#paper-5' });
+test('navigating to a paper hash reveals it even after an empty search', t => {
+  const s = setup(t);
   s.search('no such paper');
   assert.ok(s.$('#paper-5').hidden);
-  s.click('.work-picks a[href="#paper-5"]');
+  s.w.location.hash = '#paper-5';
+  s.w.dispatchEvent(new s.w.Event('hashchange'));
   assert.equal(s.$('#paper-5').hidden, false);
 });
