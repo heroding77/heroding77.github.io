@@ -2,12 +2,12 @@
   "scholar_id": "N4NNsRMAAAAJ",
   "name": "Zichen Ding",
   "affiliation": "NaiveAI | Shanghai AI Laboratory | East China Normal University",
-  "citedby": 3845,
-  "citedby5y": 3833,
+  "citedby": 4000,
+  "citedby5y": 3988,
   "hindex": 14,
   "hindex5y": 14,
-  "i10index": 17,
-  "i10index5y": 17,
+  "i10index": 20,
+  "i10index5y": 20,
   "publications": {
     "N4NNsRMAAAAJ:roLk4NBRz8UC": {
       "author_pub_id": "N4NNsRMAAAAJ:roLk4NBRz8UC",
@@ -16,7 +16,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 2281
+      "num_citations": 2393
     },
     "N4NNsRMAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "N4NNsRMAAAAJ:UeHWp8X0CEIC",
@@ -25,7 +25,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 522
+      "num_citations": 537
     },
     "N4NNsRMAAAAJ:u5HHmVD_uO8C": {
       "author_pub_id": "N4NNsRMAAAAJ:u5HHmVD_uO8C",
@@ -34,7 +34,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 308
+      "num_citations": 310
     },
     "N4NNsRMAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "N4NNsRMAAAAJ:Y0pCki6q_DkC",
@@ -43,7 +43,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 208
+      "num_citations": 214
     },
     "N4NNsRMAAAAJ:WF5omc3nYNoC": {
       "author_pub_id": "N4NNsRMAAAAJ:WF5omc3nYNoC",
@@ -52,7 +52,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 87
+      "num_citations": 88
     },
     "N4NNsRMAAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "N4NNsRMAAAAJ:9yKSN-GCB0IC",
@@ -61,7 +61,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 81
+      "num_citations": 83
     },
     "N4NNsRMAAAAJ:0EnyYjriUFMC": {
       "author_pub_id": "N4NNsRMAAAAJ:0EnyYjriUFMC",
@@ -70,7 +70,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 71
+      "num_citations": 73
     },
     "N4NNsRMAAAAJ:ufrVoPGSRksC": {
       "author_pub_id": "N4NNsRMAAAAJ:ufrVoPGSRksC",
@@ -79,7 +79,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 62
+      "num_citations": 63
     },
     "N4NNsRMAAAAJ:MXK_kJrjxJIC": {
       "author_pub_id": "N4NNsRMAAAAJ:MXK_kJrjxJIC",
@@ -88,7 +88,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 34
+      "num_citations": 35
     },
     "N4NNsRMAAAAJ:mVmsd5A6BfQC": {
       "author_pub_id": "N4NNsRMAAAAJ:mVmsd5A6BfQC",
@@ -106,7 +106,7 @@
         "pub_year": "2026"
       },
       "filled": false,
-      "num_citations": 25
+      "num_citations": 26
     },
     "N4NNsRMAAAAJ:2osOgNQ5qMEC": {
       "author_pub_id": "N4NNsRMAAAAJ:2osOgNQ5qMEC",
@@ -115,7 +115,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 18
+      "num_citations": 19
     },
     "N4NNsRMAAAAJ:L8Ckcad2t8MC": {
       "author_pub_id": "N4NNsRMAAAAJ:L8Ckcad2t8MC",
@@ -151,13 +151,31 @@
         "pub_year": "2026"
       },
       "filled": false,
-      "num_citations": 11
+      "num_citations": 12
     },
     "N4NNsRMAAAAJ:9ZlFYXVOiuMC": {
       "author_pub_id": "N4NNsRMAAAAJ:9ZlFYXVOiuMC",
       "bib": {
         "title": "Grace: Reinforcement learning for grounded response and abstention under contextual evidence",
         "pub_year": "2026"
+      },
+      "filled": false,
+      "num_citations": 12
+    },
+    "N4NNsRMAAAAJ:7PzlFSSx8tAC": {
+      "author_pub_id": "N4NNsRMAAAAJ:7PzlFSSx8tAC",
+      "bib": {
+        "title": "Tide: Trajectory-based diagnostic evaluation of test-time improvement in llm agents",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "num_citations": 11
+    },
+    "N4NNsRMAAAAJ:4DMP91E08xMC": {
+      "author_pub_id": "N4NNsRMAAAAJ:4DMP91E08xMC",
+      "bib": {
+        "title": "OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models",
+        "pub_year": "2025"
       },
       "filled": false,
       "num_citations": 11
@@ -169,7 +187,7 @@
         "pub_year": "2026"
       },
       "filled": false,
-      "num_citations": 9
+      "num_citations": 10
     },
     "N4NNsRMAAAAJ:mB3voiENLucC": {
       "author_pub_id": "N4NNsRMAAAAJ:mB3voiENLucC",
@@ -179,24 +197,6 @@
       },
       "filled": false,
       "num_citations": 9
-    },
-    "N4NNsRMAAAAJ:7PzlFSSx8tAC": {
-      "author_pub_id": "N4NNsRMAAAAJ:7PzlFSSx8tAC",
-      "bib": {
-        "title": "Tide: Trajectory-based diagnostic evaluation of test-time improvement in llm agents",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 9
-    },
-    "N4NNsRMAAAAJ:4DMP91E08xMC": {
-      "author_pub_id": "N4NNsRMAAAAJ:4DMP91E08xMC",
-      "bib": {
-        "title": "OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models",
-        "pub_year": "2025"
-      },
-      "filled": false,
-      "num_citations": 6
     },
     "N4NNsRMAAAAJ:Tyk-4Ss8FVUC": {
       "author_pub_id": "N4NNsRMAAAAJ:Tyk-4Ss8FVUC",
@@ -225,19 +225,19 @@
       "filled": false,
       "num_citations": 3
     },
-    "N4NNsRMAAAAJ:70eg2SAEIzsC": {
-      "author_pub_id": "N4NNsRMAAAAJ:70eg2SAEIzsC",
-      "bib": {
-        "title": "OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 2
-    },
     "N4NNsRMAAAAJ:hMod-77fHWUC": {
       "author_pub_id": "N4NNsRMAAAAJ:hMod-77fHWUC",
       "bib": {
         "title": "AgentCompass: A Unified Evaluation Infrastructure for Agent Capabilities",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "num_citations": 3
+    },
+    "N4NNsRMAAAAJ:70eg2SAEIzsC": {
+      "author_pub_id": "N4NNsRMAAAAJ:70eg2SAEIzsC",
+      "bib": {
+        "title": "OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools",
         "pub_year": "2026"
       },
       "filled": false,
@@ -283,5 +283,5 @@
   "publications_complete": true,
   "source": "Google Scholar",
   "source_url": "https://scholar.google.com/citations?user=N4NNsRMAAAAJ&hl=en",
-  "updated": "2026-12-03T17:32:21+08:00"
+  "updated": "2026-12-09T03:51:25+08:00"
 }
