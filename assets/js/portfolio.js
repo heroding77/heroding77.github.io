@@ -26,7 +26,9 @@
       "aria-label",
       `Switch to ${dark ? "light" : "dark"} theme`,
     );
-    $('meta[name="theme-color"]').content = dark ? "#15171a" : "#f8f7f3";
+    $('meta[name="theme-color"]').content = getComputedStyle(root)
+      .getPropertyValue("--bg")
+      .trim();
   };
   syncTheme();
   themeButton.addEventListener("click", () => {

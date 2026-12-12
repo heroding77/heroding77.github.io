@@ -11,7 +11,7 @@
   <meta property="og:description" content="{{ site.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="{{ '/images/person.jpg' | absolute_url }}">
-  <meta name="theme-color" content="#f8f7f3">
+  <meta name="theme-color" content="#ffffff">
   {% include favicons.html %}
   <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.data.assets.css }}">
   <script>(() => { let theme; try { theme = localStorage.getItem('zd-theme'); } catch (_) {} document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); })();</script>
@@ -27,10 +27,43 @@
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V4H4v12h4"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
     <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
-    <symbol id="i-dir-cua" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2.2"/><path d="M3 8.2h18"/><path d="M13 11.2 19.8 14l-2.9 1-1 2.9-2.9-6.7Z" fill="currentColor" fill-opacity="0.18"/></symbol>
-    <symbol id="i-dir-rsi" viewBox="0 0 24 24"><path d="M19.2 10.6A7.3 7.3 0 0 0 6.6 6.7"/><path d="M16.4 10.6h2.9V7.7"/><path d="M4.8 13.4a7.3 7.3 0 0 0 12.6 3.9"/><path d="M7.6 13.4H4.7v2.9"/><path d="m12 9.4 2 2.6-2 2.6-2-2.6Z" fill="currentColor" fill-opacity="0.18"/></symbol>
-    <symbol id="i-dir-reason" viewBox="0 0 24 24"><path d="M7.2 12h2.2c1.2 0 1.4-4.8 2.8-4.8h.6M9.4 12c1.2 0 1.4 4.8 2.8 4.8h.6M16.5 7.2c1.1 0 1.3 4.8 2.2 4.8M16.5 16.8c1.1 0 1.3-4.8 2.2-4.8"/><circle cx="5.2" cy="12" r="2"/><circle cx="14.6" cy="7.2" r="1.9"/><circle cx="14.6" cy="16.8" r="1.9"/><circle cx="19.8" cy="12" r="2" fill="currentColor" fill-opacity="0.18"/></symbol>
-    <symbol id="i-dir-multi" viewBox="0 0 24 24"><rect x="3.2" y="3.2" width="7.6" height="7.6" rx="1.8"/><circle cx="7" cy="7" r="1.6" fill="currentColor" fill-opacity="0.22"/><rect x="13.2" y="3.2" width="7.6" height="7.6" rx="1.8"/><path d="M15.4 6.1h3.2M15.4 8.2h2.2"/><rect x="3.2" y="13.2" width="7.6" height="7.6" rx="1.8"/><path d="m5 17.8 1.3-2 1.3 2.4 1.2-1.4"/><rect x="13.2" y="13.2" width="7.6" height="7.6" rx="1.8" fill="currentColor" fill-opacity="0.16"/><path d="M17 15.2v3.6M15.2 17h3.6"/></symbol>
+    <symbol id="i-scholar" viewBox="0 0 24 24">
+      <path d="M1.5 9 12 3.8 22.5 9 12 14.3Z" fill="currentColor" fill-opacity=".15"/>
+      <path d="M5.5 11.3v5.9Q12 22 18.5 17.2v-5.9M22.5 9v7.4"/>
+    </symbol>
+    <!-- GitHub mark from the bundled Font Awesome Free Brands font (Fonticons, Inc., CC BY 4.0). -->
+    <symbol id="i-github" viewBox="0 0 496 496">
+      <path transform="translate(0 448) scale(1 -1)" stroke="none" fill="currentColor" d="M165.9 50.6C165.9 48.6 163.6 47 160.7 47C157.4 46.7 155.1 48.3 155.1 50.6C155.1 52.6 157.4 54.2 160.3 54.2C163.3 54.5 165.9 52.9 165.9 50.6zM134.8 55.1C134.1 53.1 136.1 50.8 139.1 50.2C141.7 49.2 144.7 50.2 145.3 52.2S144 56.5 141 57.4C138.4 58.1 135.5 57.1 134.8 55.1zM179 56.8C176.1 56.1 174.1 54.2 174.4 51.9C174.7 49.9 177.3 48.6 180.3 49.3C183.2 50 185.2 51.9 184.9 53.9C184.6 55.8 181.9 57.1 179 56.8zM244.8 440C106.1 440 0 334.7 0 196C0 85.1 69.8 -9.8 169.5 -43.2C182.3 -45.5 186.8 -37.6 186.8 -31.1C186.8 -24.9 186.5 9.3 186.5 30.3C186.5 30.3 116.5 15.3 101.8 60.1C101.8 60.1 90.4 89.2 74 96.7C74 96.7 51.1 112.4 75.6 112.1C75.6 112.1 100.5 110.1 114.2 86.3C136.1 47.7 172.8 58.8 187.1 65.4C189.4 81.4 195.9 92.5 203.1 99.1C147.2 105.3 90.8 113.4 90.8 209.6C90.8 237.1 98.4 250.9 114.4 268.5C111.8 275 103.3 301.8 117 336.4C137.9 342.9 186 309.4 186 309.4C206 315 227.5 317.9 248.8 317.9S291.6 315 311.6 309.4C311.6 309.4 359.7 343 380.6 336.4C394.3 301.7 385.8 275 383.2 268.5C399.2 250.8 409.0 237.0 409.0 209.6C409.0 113.1 350.1 105.4 294.2 99.1C303.4 91.2 311.2 76.2 311.2 52.7C311.2 19.0 310.9 -22.7 310.9 -30.9C310.9 -37.4 315.5 -45.3 328.2 -43C428.2 -9.8 496 85.1 496 196C496 334.7 383.5 440 244.8 440zM97.2 95.1C95.9 94.1 96.2 91.8 97.9 89.9C99.5 88.3 101.8 87.6 103.1 88.9C104.4 89.9 104.1 92.2 102.4 94.1C100.8 95.7 98.5 96.4 97.2 95.1zM86.4 103.2C85.7 101.9 86.7 100.3 88.7 99.3C90.3 98.3 92.3 98.6 93 100.0C93.7 101.3 92.7 102.9 90.7 103.9C88.7 104.5 87.1 104.2 86.4 103.2zM118.8 67.6C117.2 66.3 117.8 63.3 120.1 61.4C122.4 59.1 125.3 58.8 126.6 60.4C127.9 61.7 127.3 64.7 125.3 66.6C123.1 68.9 120.1 69.2 118.8 67.6zM107.4 82.3C105.8 81.3 105.8 78.7 107.4 76.4C109 74.1 111.7 73.1 113 74.1C114.6 75.4 114.6 78 113 80.3C111.6 82.6 109 83.6 107.4 82.3z"/>
+    </symbol>
+    <symbol id="i-dir-cua" viewBox="0 0 48 48">
+      <rect x="9" y="5" width="33" height="26" rx="4" fill="currentColor" fill-opacity=".13" stroke-opacity=".52"/>
+      <rect x="4" y="11" width="33" height="26" rx="4" fill="var(--surface)"/>
+      <path d="M5 19h31M10 15h.2m3.8 0h.2m3.8 0h.2M10 25h11m-11 5h6"/>
+      <path d="m25 24 6.2 18.3 3.4-6.2 6.3 6.3 3.1-3.1-6.3-6.3 6.2-3.4z" stroke="var(--surface)" stroke-width="3" fill="currentColor" paint-order="stroke"/>
+    </symbol>
+    <symbol id="i-dir-rsi" viewBox="0 0 48 48">
+      <path d="M5 25a19 19 0 0 1 33-13M32 12h6V6M43 23a19 19 0 0 1-33 13M10 42v-6h6"/>
+      <path d="m12 29 12 6 12-6-12-6z" fill="currentColor" fill-opacity=".26"/>
+      <path d="m12 24 12 6 12-6-12-6z" fill="var(--surface)"/>
+      <path d="m12 19 12 6 12-6-12-6z" fill="var(--surface)"/>
+      <path d="m12 19 12 6 12-6-12-6z" fill="currentColor" fill-opacity=".17"/>
+    </symbol>
+    <symbol id="i-dir-reason" viewBox="0 0 48 48">
+      <path d="M7 24C18 24 13 9 24 9s6 15 17 15M7 24c11 0 6 15 17 15s6-15 17-15" fill="currentColor" fill-opacity=".07"/>
+      <path d="M7 24h34M24 10v27" stroke-dasharray="2 4" stroke-opacity=".55"/>
+      <g fill="var(--surface)">
+        <circle cx="7" cy="24" r="4"/><circle cx="41" cy="24" r="4"/>
+        <circle cx="24" cy="39" r="4"/><circle cx="24" cy="9" r="4"/>
+      </g>
+      <circle cx="24" cy="24" r="4" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-dir-multi" viewBox="0 0 48 48">
+      <rect x="14" y="6" width="30" height="26" rx="4" fill="currentColor" fill-opacity=".1"/>
+      <path d="M21 12h16m-16 5h10"/>
+      <rect x="4" y="17" width="30" height="24" rx="4" fill="var(--surface)"/>
+      <path d="m4 35 8-8 7 7 6-6 9 9q0 4-4 4H8q-4 0-4-4Z" fill="currentColor" fill-opacity=".2"/>
+      <circle cx="23" cy="23" r="2" fill="currentColor"/>
+    </symbol>
     <symbol id="i-award-spotlight" viewBox="0 0 24 24"><path d="M12 2.8 14.3 9.7 21.2 12l-6.9 2.3L12 21.2l-2.3-6.9L2.8 12l6.9-2.3Z" fill="currentColor" fill-opacity="0.24"/><path d="M19 4v2.6M17.7 5.3h2.6"/></symbol>
     <symbol id="i-award-oral" viewBox="0 0 24 24"><circle cx="12" cy="9.2" r="5.4" fill="currentColor" fill-opacity="0.22"/><path d="m9.2 14-1.3 7 4.1-2.2 4.1 2.2-1.3-7"/><circle cx="12" cy="9.2" r="2"/></symbol>
     <symbol id="i-award-best" viewBox="0 0 24 24"><path d="M7.5 3.8h9v4.9a4.5 4.5 0 0 1-9 0V3.8Z" fill="currentColor" fill-opacity="0.26"/><path d="M7.5 5.4H4.8a1.7 1.7 0 0 0-1.7 1.7v.6a3.4 3.4 0 0 0 3.4 3.4h1.2M16.5 5.4h2.7a1.7 1.7 0 0 1 1.7 1.7v.6a3.4 3.4 0 0 1-3.4 3.4h-1.2M12 13.2v4.3M8.4 20.2h7.2M9.5 17.5h5"/></symbol>
