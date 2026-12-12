@@ -357,9 +357,11 @@ test("mobile menu, Escape, desktop resize and search shortcut preserve keyboard 
   s.click(".menu-toggle");
   s.media.get("(min-width: 641px)").emit(true);
   assert.equal(s.$("#mobile-nav").hidden, true);
+  s.click(".menu-toggle");
   s.d.body.dispatchEvent(
     new s.w.KeyboardEvent("keydown", { key: "/", bubbles: true }),
   );
+  assert.equal(s.$("#mobile-nav").hidden, true);
   assert.equal(s.d.activeElement, s.$("#paper-search"));
   s.search("OS-Helix");
   s.$("#paper-search").dispatchEvent(
@@ -370,6 +372,18 @@ test("mobile menu, Escape, desktop resize and search shortcut preserve keyboard 
     }),
   );
   assert.equal(s.$("#paper-search").value, "OS-Helix");
+});
+
+test("mobile navigation closes on home, section links and clicks outside the header", (t) => {
+  const s = setup(t);
+  for (const target of [".site-header .wordmark", '#mobile-nav a[href="#news"]', "main"]) {
+    s.click(".menu-toggle");
+    s.click(".theme-toggle");
+    assert.equal(s.$("#mobile-nav").hidden, false);
+    s.click(target);
+    assert.equal(s.$("#mobile-nav").hidden, true);
+    assert.equal(s.$(".menu-toggle").getAttribute("aria-expanded"), "false");
+  }
 });
 
 test("theme follows the OS until manually chosen, including denied or invalid storage", (t) => {
@@ -430,6 +444,7 @@ test("homepage reading order leads with identity and recent updates, and preserv
   }
   const globe = s.$("#mmvst_globe");
   assert.ok(globe, "MapMyVisitors globe script should be present");
+  assert.ok(globe.hasAttribute("async"), "The visitor widget must not block navigation and filtering");
   assert.equal(
     globe.getAttribute("src"),
     "https://mapmyvisitors.com/globe.js?d=C73LXGj9hHgRHh1tddEIc_z3OH7DwCLi_0X65fA9TeQ",

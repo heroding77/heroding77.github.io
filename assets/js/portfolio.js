@@ -49,6 +49,7 @@
   });
 
   // Mobile navigation
+  const headerActions = $(".header-actions");
   const menuButton = $(".menu-toggle");
   const mobileNav = $(".mobile-nav");
   const closeMenu = () => {
@@ -67,9 +68,9 @@
     );
     $("use", menuButton).setAttribute("href", opening ? "#i-close" : "#i-menu");
   });
-  $$("a", mobileNav).forEach((link) =>
-    link.addEventListener("click", closeMenu),
-  );
+  document.addEventListener("click", (event) => {
+    if (!mobileNav.hidden && !headerActions.contains(event.target)) closeMenu();
+  });
   document.addEventListener("keydown", (event) => {
     if (event.key === "Escape" && !mobileNav.hidden) {
       closeMenu();
@@ -311,6 +312,7 @@
     )
       return;
     event.preventDefault();
+    if (!mobileNav.hidden) closeMenu();
     $("#publications").scrollIntoView({
       behavior: reducedMotion.matches ? "auto" : "smooth",
     });
