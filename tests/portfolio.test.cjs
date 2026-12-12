@@ -303,11 +303,33 @@ test("pagination reaches every paper once, and reset clears all filter state", (
   assert.equal(s.ids().length, 6);
 });
 
-test("research cards and direct publication links reveal work outside the selected collection", (t) => {
+test("profile keywords and research directions apply their topic across all publications", (t) => {
   const s = setup(t);
-  s.search("absent-paper");
-  s.click('[data-research="science"]');
-  assert.deepEqual(s.ids(), ["paper-22", "paper-24", "paper-9"]);
+  const topics = ["gui", "science", "multimodal"];
+  for (const [area, categories] of [
+    [".about-interests", topics],
+    [".focus-grid", [...topics, "language"]],
+  ]) {
+    for (const topic of categories) {
+      s.click('[data-collection="selected"]');
+      s.search("absent-paper");
+      s.click(`${area} a[href="#publications"][data-research="${topic}"]`);
+      assert.equal(s.$("#paper-search").value, "");
+      assert.equal(s.$(".paper-tab.active").dataset.collection, "all");
+      assert.equal(s.$(".topic-chip.active").dataset.topic, topic);
+      assert.ok(s.$(".filter-switch").classList.contains("active"));
+      const matches = data.filter((paper) => paper.category === topic);
+      assert.deepEqual(
+        s.ids(),
+        orderedPapers(matches).slice(0, 6).map((paper) => paper.id),
+      );
+    }
+  }
+  s.click('[data-topic="all"]');
+  assert.ok(!s.$(".filter-switch").classList.contains("active"));
+});
+
+test("direct publication links reveal work outside the selected collection", (t) => {
   const deep = setup(t, { hash: "#paper-27" });
   assert.equal(deep.$("#paper-27").hidden, false);
   assert.equal(deep.scrolls.at(-1).id, "paper-27");

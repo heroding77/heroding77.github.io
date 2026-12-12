@@ -192,6 +192,7 @@
       button.classList.toggle("active", active);
       button.setAttribute("aria-pressed", String(active));
     });
+    topicToggle.classList.toggle("active", topic !== "all");
     $$(".topic-chip").forEach((button) => {
       const active = button.dataset.topic === topic;
       if (active)
