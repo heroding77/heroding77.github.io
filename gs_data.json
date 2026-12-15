@@ -2,12 +2,12 @@
   "scholar_id": "N4NNsRMAAAAJ",
   "name": "Zichen Ding",
   "affiliation": "NaiveAI | Shanghai AI Laboratory | East China Normal University",
-  "citedby": 4000,
-  "citedby5y": 3988,
+  "citedby": 4093,
+  "citedby5y": 4080,
   "hindex": 14,
   "hindex5y": 14,
-  "i10index": 20,
-  "i10index5y": 20,
+  "i10index": 21,
+  "i10index5y": 21,
   "publications": {
     "N4NNsRMAAAAJ:roLk4NBRz8UC": {
       "author_pub_id": "N4NNsRMAAAAJ:roLk4NBRz8UC",
@@ -16,7 +16,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 2393
+      "num_citations": 2461
     },
     "N4NNsRMAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "N4NNsRMAAAAJ:UeHWp8X0CEIC",
@@ -25,7 +25,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 537
+      "num_citations": 546
     },
     "N4NNsRMAAAAJ:u5HHmVD_uO8C": {
       "author_pub_id": "N4NNsRMAAAAJ:u5HHmVD_uO8C",
@@ -34,7 +34,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 310
+      "num_citations": 313
     },
     "N4NNsRMAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "N4NNsRMAAAAJ:Y0pCki6q_DkC",
@@ -43,7 +43,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 214
+      "num_citations": 217
     },
     "N4NNsRMAAAAJ:WF5omc3nYNoC": {
       "author_pub_id": "N4NNsRMAAAAJ:WF5omc3nYNoC",
@@ -52,7 +52,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 88
+      "num_citations": 90
     },
     "N4NNsRMAAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "N4NNsRMAAAAJ:9yKSN-GCB0IC",
@@ -61,7 +61,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 83
+      "num_citations": 85
     },
     "N4NNsRMAAAAJ:0EnyYjriUFMC": {
       "author_pub_id": "N4NNsRMAAAAJ:0EnyYjriUFMC",
@@ -79,7 +79,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 63
+      "num_citations": 64
     },
     "N4NNsRMAAAAJ:MXK_kJrjxJIC": {
       "author_pub_id": "N4NNsRMAAAAJ:MXK_kJrjxJIC",
@@ -88,7 +88,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 35
+      "num_citations": 36
     },
     "N4NNsRMAAAAJ:mVmsd5A6BfQC": {
       "author_pub_id": "N4NNsRMAAAAJ:mVmsd5A6BfQC",
@@ -135,6 +135,24 @@
       "filled": false,
       "num_citations": 16
     },
+    "N4NNsRMAAAAJ:R3hNpaxXUhUC": {
+      "author_pub_id": "N4NNsRMAAAAJ:R3hNpaxXUhUC",
+      "bib": {
+        "title": "OpenMobile: Building open mobile agents with task and trajectory synthesis",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "num_citations": 13
+    },
+    "N4NNsRMAAAAJ:4DMP91E08xMC": {
+      "author_pub_id": "N4NNsRMAAAAJ:4DMP91E08xMC",
+      "bib": {
+        "title": "OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models",
+        "pub_year": "2025"
+      },
+      "filled": false,
+      "num_citations": 13
+    },
     "N4NNsRMAAAAJ:qjMakFHDy7sC": {
       "author_pub_id": "N4NNsRMAAAAJ:qjMakFHDy7sC",
       "bib": {
@@ -143,15 +161,6 @@
       },
       "filled": false,
       "num_citations": 13
-    },
-    "N4NNsRMAAAAJ:R3hNpaxXUhUC": {
-      "author_pub_id": "N4NNsRMAAAAJ:R3hNpaxXUhUC",
-      "bib": {
-        "title": "OpenMobile: Building open mobile agents with task and trajectory synthesis",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 12
     },
     "N4NNsRMAAAAJ:9ZlFYXVOiuMC": {
       "author_pub_id": "N4NNsRMAAAAJ:9ZlFYXVOiuMC",
@@ -167,15 +176,6 @@
       "bib": {
         "title": "Tide: Trajectory-based diagnostic evaluation of test-time improvement in llm agents",
         "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 11
-    },
-    "N4NNsRMAAAAJ:4DMP91E08xMC": {
-      "author_pub_id": "N4NNsRMAAAAJ:4DMP91E08xMC",
-      "bib": {
-        "title": "OS-Oracle: A Comprehensive Framework for Cross-Platform GUI Critic Models",
-        "pub_year": "2025"
       },
       "filled": false,
       "num_citations": 11
@@ -196,7 +196,7 @@
         "pub_year": "2026"
       },
       "filled": false,
-      "num_citations": 9
+      "num_citations": 10
     },
     "N4NNsRMAAAAJ:Tyk-4Ss8FVUC": {
       "author_pub_id": "N4NNsRMAAAAJ:Tyk-4Ss8FVUC",
@@ -283,5 +283,5 @@
   "publications_complete": true,
   "source": "Google Scholar",
   "source_url": "https://scholar.google.com/citations?user=N4NNsRMAAAAJ&hl=en",
-  "updated": "2026-12-10T06:51:27+08:00"
+  "updated": "2026-12-15T12:09:51+08:00"
 }
