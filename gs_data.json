@@ -2,8 +2,8 @@
   "scholar_id": "N4NNsRMAAAAJ",
   "name": "Zichen Ding",
   "affiliation": "NaiveAI | Shanghai AI Laboratory | East China Normal University",
-  "citedby": 4093,
-  "citedby5y": 4080,
+  "citedby": 4113,
+  "citedby5y": 4100,
   "hindex": 14,
   "hindex5y": 14,
   "i10index": 21,
@@ -16,7 +16,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 2461
+      "num_citations": 2479
     },
     "N4NNsRMAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "N4NNsRMAAAAJ:UeHWp8X0CEIC",
@@ -142,7 +142,7 @@
         "pub_year": "2026"
       },
       "filled": false,
-      "num_citations": 13
+      "num_citations": 14
     },
     "N4NNsRMAAAAJ:4DMP91E08xMC": {
       "author_pub_id": "N4NNsRMAAAAJ:4DMP91E08xMC",
@@ -216,6 +216,15 @@
       "filled": false,
       "num_citations": 4
     },
+    "N4NNsRMAAAAJ:70eg2SAEIzsC": {
+      "author_pub_id": "N4NNsRMAAAAJ:70eg2SAEIzsC",
+      "bib": {
+        "title": "Openmobile-2: Building versatile mobile agents with scalable environments and app-native tools",
+        "pub_year": "2026"
+      },
+      "filled": false,
+      "num_citations": 3
+    },
     "N4NNsRMAAAAJ:J_g5lzvAfSwC": {
       "author_pub_id": "N4NNsRMAAAAJ:J_g5lzvAfSwC",
       "bib": {
@@ -233,15 +242,6 @@
       },
       "filled": false,
       "num_citations": 3
-    },
-    "N4NNsRMAAAAJ:70eg2SAEIzsC": {
-      "author_pub_id": "N4NNsRMAAAAJ:70eg2SAEIzsC",
-      "bib": {
-        "title": "OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 2
     },
     "N4NNsRMAAAAJ:j3f4tGmQtD8C": {
       "author_pub_id": "N4NNsRMAAAAJ:j3f4tGmQtD8C",
@@ -283,5 +283,5 @@
   "publications_complete": true,
   "source": "Google Scholar",
   "source_url": "https://scholar.google.com/citations?user=N4NNsRMAAAAJ&hl=en",
-  "updated": "2026-12-15T12:09:51+08:00"
+  "updated": "2026-12-17T02:29:17+08:00"
 }
