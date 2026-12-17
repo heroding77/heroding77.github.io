@@ -1,5 +1,9 @@
 [
   {
+    "date": "2026.12",
+    "body": "Four papers (<a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arxiv.org/pdf/2610.22234\">OS-Helix</a>, <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arxiv.org/abs/2610.33907\">OS-Wizard</a>, <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arxiv.org/pdf/2610.14157v1\">OpenMobile-2</a>, and <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arxiv.org/abs/2607.28609\">OSReward</a>) are accepted to ICLR 2027! See you in the US! 🇺🇸"
+  },
+  {
     "date": "2026.10",
     "body": "We present <a target=\"_blank\" rel=\"noopener noreferrer\" href=\"https://arxiv.org/pdf/2610.22234\">OS-Helix</a>, an end-to-end trained CUA that treats GUI interaction and code execution as actions of one policy."
   },

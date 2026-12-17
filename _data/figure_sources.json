@@ -328,5 +328,20 @@
     "output": "images/previews/figure-paper-28.webp",
     "background": "white",
     "retrieved": "2026-10-20"
+  },
+  {
+    "paper_id": "paper-29",
+    "source_url": "https://arxiv.org/abs/2610.33907",
+    "page": 4,
+    "figure": 2,
+    "clip": [
+      108,
+      81,
+      505,
+      299
+    ],
+    "output": "images/previews/figure-paper-29.webp",
+    "background": "white",
+    "retrieved": "2026-12-17"
   }
 ]

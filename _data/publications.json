@@ -137,7 +137,7 @@
   {
     "title": "OS-Helix: Unifying GUI Interaction and Code Execution in Native Computer-Using Agents",
     "url": "https://arxiv.org/pdf/2610.22234",
-    "venue": "Preprint",
+    "venue": "ICLR 2027",
     "image": "images/previews/os_helix.webp",
     "authors": "Bowen Yang*, Kaiming Jin*, Zichen Ding*, Zhenyu Wu, Zehao Li, Zhoumianze Liu, Kanzhi Cheng, Fangzhi Xu, Yanan Sun, Qiushi Sun, Yu Qiao",
     "links": [
@@ -161,10 +161,11 @@
     ],
     "selected": true,
     "id": "paper-1",
-    "year": 2026,
+    "year": 2027,
     "category": "gui",
-    "track": "preprint",
-    "venue_name": "Preprint",
+    "track": "conference",
+    "venue_name": "ICLR 2027",
+    "ccf": "A",
     "contribution": "Co-first author"
   },
   {
@@ -296,9 +297,33 @@
     "contribution": "Co-first author"
   },
   {
+    "title": "OS-Wizard: Scaling Computer-Using Agents to Specialized Software via Knowledge-Guided Exploration",
+    "url": "https://arxiv.org/abs/2610.33907",
+    "venue": "ICLR 2027",
+    "authors": "Zhoumianze Liu, Zichen Ding, Bowen Yang, Zehao Li, Zhenyu Wu, Yibo Zhao, Kanzhi Cheng, Yian Wang, Yanan Sun, Qiushi Sun, Yu Qiao",
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.33907"
+      }
+    ],
+    "summary": [
+      "A knowledge-guided automated trajectory collection framework combining tutorial-guided tree exploration with a hybrid GUI–Code action space for specialized desktop software."
+    ],
+    "selected": false,
+    "id": "paper-29",
+    "year": 2027,
+    "category": "gui",
+    "image": "images/previews/figure-paper-29.webp",
+    "image_alt": "OS-Wizard — Figure 2 from the paper",
+    "track": "conference",
+    "venue_name": "ICLR 2027",
+    "ccf": "A"
+  },
+  {
     "title": "OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools",
     "url": "https://arxiv.org/pdf/2610.14157v1",
-    "venue": "Preprint",
+    "venue": "ICLR 2027",
     "authors": "Chenyang Yan, Yingying Zhang, Kanzhi Cheng, Qiushi Sun, Zhengyuan Pan, Zheng Ma, Hang Yan, Yian Wang, Nuo Chen, Jialin Cao, Xingdong Gong, Wenpo Song, Han Chen, Zichen Ding, Fangzhi Xu, Shujian Huang, Xinyu Dai, Yichen Liu, Tiankuo Yao, Bo Wang, Ben Kao, Jianbing Zhang, Lewei Lu, Dahua Lin.",
     "links": [
       {
@@ -313,17 +338,18 @@
     "summary": [],
     "selected": false,
     "id": "paper-10",
-    "year": 2026,
+    "year": 2027,
     "category": "gui",
     "image": "images/previews/figure-paper-10.webp",
     "image_alt": "OpenMobile-2 — Figure 2 from the paper",
-    "track": "preprint",
-    "venue_name": "Preprint"
+    "track": "conference",
+    "venue_name": "ICLR 2027",
+    "ccf": "A"
   },
   {
     "title": "OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models",
     "url": "https://arxiv.org/abs/2607.28609",
-    "venue": "Preprint",
+    "venue": "ICLR 2027",
     "authors": "Qiushi Sun, Kanzhi Cheng, Yian Wang, Bowen Yang, Hang Yan, Liheng Chen, Fangzhi Xu, Zichen Ding, Nuo Chen, Jialin Cao, Xingdong Gong, Zehao Li, Kaiming Jin, Xinfeng Yuan, Zhoumianze Liu, Jingyang Gong, Zhangyue Yin, Jiahui Gao, Zhiyong Wu, Tianbao Xie, Jianbing Zhang, Ben Kao, Lingpeng Kong.",
     "links": [
       {
@@ -338,12 +364,13 @@
     "summary": [],
     "selected": false,
     "id": "paper-11",
-    "year": 2026,
+    "year": 2027,
     "category": "gui",
     "image": "images/previews/figure-paper-11.webp",
     "image_alt": "OSReward — Figure 3 from the paper",
-    "track": "preprint",
-    "venue_name": "Preprint"
+    "track": "conference",
+    "venue_name": "ICLR 2027",
+    "ccf": "A"
   },
   {
     "title": "Skill is Not One-Size-Fits-All: Model-Aware Skill Alignment for LLM Agents",

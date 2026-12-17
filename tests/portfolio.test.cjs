@@ -8,6 +8,7 @@ const site = resolve(process.env.PORTFOLIO_SITE_DIR || resolve(root, "_site"));
 const html = readFileSync(resolve(site, "index.html"), "utf8");
 const script = readFileSync(resolve(root, "assets/js/portfolio.js"), "utf8");
 const data = JSON.parse(readFileSync(resolve(root, "_data/publications.json")));
+const news = JSON.parse(readFileSync(resolve(root, "_data/news.json")));
 const snapshot = JSON.parse(readFileSync(resolve(root, "_data/scholar.json")));
 const flush = () => new Promise((resolve) => setImmediate(resolve));
 
@@ -211,11 +212,14 @@ test("search by year includes preprints and ignores interface labels", (t) => {
   const s = setup(t);
   s.search("2026");
   s.loadAll();
-  assert.ok(s.ids().includes("paper-1"), "OS-Helix is a 2026 preprint");
+  assert.ok(s.ids().includes("paper-2"), "OS-Themis is a 2026 preprint");
   assert.deepEqual(
     new Set(s.ids()),
     new Set(data.filter((p) => p.year === 2026).map((p) => p.id)),
   );
+  s.search("ICLR 2027");
+  s.loadAll();
+  assert.deepEqual(s.ids(), ["paper-29", "paper-1", "paper-10", "paper-11"]);
   s.search("copy reference");
   assert.equal(s.ids().length, 0);
   assert.equal(s.$(".empty-state").hidden, false);
@@ -338,8 +342,9 @@ test("direct publication links reveal work outside the selected collection", (t)
 test("news archive toggles all entries and restores its collapsed state", (t) => {
   const s = setup(t);
   assert.equal(s.d.querySelectorAll(".news-item:not([hidden])").length, 5);
+  assert.match(s.$(".news-item .news-body").textContent, /ICLR 2027.*🇺🇸/);
   s.click(".news-toggle");
-  assert.equal(s.d.querySelectorAll(".news-item:not([hidden])").length, 22);
+  assert.equal(s.d.querySelectorAll(".news-item:not([hidden])").length, news.length);
   s.click(".news-toggle");
   assert.equal(s.d.querySelectorAll(".news-item:not([hidden])").length, 5);
   assert.equal(s.$(".news-toggle").getAttribute("aria-expanded"), "false");
@@ -463,7 +468,7 @@ test("copy reference uses the correct paper; clipboard failures clean up and rep
   s.click("#paper-1 .copy-citation");
   await flush();
   assert.ok(s.w.copied.includes("OS-Helix:"));
-  assert.ok(s.w.copied.includes("Preprint, 2026."));
+  assert.ok(s.w.copied.includes("ICLR 2027."));
   for (const options of [
     { clipboardDenied: true },
     { clipboardDenied: true, legacyClipboardFails: true },
@@ -792,7 +797,7 @@ test("Selected defaults to first-release chronology and All publications default
   assert.ok(firstPreprint > 0);
   assert.ok(all.slice(0, firstPreprint).every(p => p.track !== 'preprint'));
   assert.ok(all.slice(firstPreprint).every(p => p.track === 'preprint'));
-  assert.deepEqual(all.slice(0, 6).map(p => p.id), ['paper-14', 'paper-15', 'paper-16', 'paper-18', 'paper-3', 'paper-4']);
+  assert.deepEqual(all.slice(0, 6).map(p => p.id), ['paper-29', 'paper-1', 'paper-10', 'paper-11', 'paper-14', 'paper-15']);
   s.sort('oldest');
   s.click('[data-collection="selected"]');
   assert.equal(s.$('#paper-sort').value, 'newest');

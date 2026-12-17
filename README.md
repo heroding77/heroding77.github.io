@@ -76,7 +76,7 @@ CSS crops its full lockup to the symbol for legibility beside the company name.
 
 ### Paper figures and metadata
 
-All 28 publications have covers. `_data/figure_sources.json` records the source
+All 29 publications have covers. `_data/figure_sources.json` records the source
 PDF, page, figure number and verified crop for newly extracted or repaired figures.
 `scripts/extract-paper-figures.py` reproduces them with PyMuPDF and Pillow; PDF
 pages are rendered on an opaque white background. Image links progressively
