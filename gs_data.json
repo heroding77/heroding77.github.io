@@ -2,10 +2,10 @@
   "scholar_id": "N4NNsRMAAAAJ",
   "name": "Zichen Ding",
   "affiliation": "NaiveAI | Shanghai AI Laboratory | East China Normal University",
-  "citedby": 4113,
-  "citedby5y": 4100,
-  "hindex": 14,
-  "hindex5y": 14,
+  "citedby": 4176,
+  "citedby5y": 4162,
+  "hindex": 15,
+  "hindex5y": 15,
   "i10index": 21,
   "i10index5y": 21,
   "publications": {
@@ -16,7 +16,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 2479
+      "num_citations": 2521
     },
     "N4NNsRMAAAAJ:UeHWp8X0CEIC": {
       "author_pub_id": "N4NNsRMAAAAJ:UeHWp8X0CEIC",
@@ -25,7 +25,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 546
+      "num_citations": 554
     },
     "N4NNsRMAAAAJ:u5HHmVD_uO8C": {
       "author_pub_id": "N4NNsRMAAAAJ:u5HHmVD_uO8C",
@@ -34,7 +34,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 313
+      "num_citations": 316
     },
     "N4NNsRMAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "N4NNsRMAAAAJ:Y0pCki6q_DkC",
@@ -43,7 +43,7 @@
         "pub_year": "2024"
       },
       "filled": false,
-      "num_citations": 217
+      "num_citations": 220
     },
     "N4NNsRMAAAAJ:WF5omc3nYNoC": {
       "author_pub_id": "N4NNsRMAAAAJ:WF5omc3nYNoC",
@@ -52,7 +52,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 90
+      "num_citations": 93
     },
     "N4NNsRMAAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "N4NNsRMAAAAJ:9yKSN-GCB0IC",
@@ -88,7 +88,7 @@
         "pub_year": "2025"
       },
       "filled": false,
-      "num_citations": 36
+      "num_citations": 37
     },
     "N4NNsRMAAAAJ:mVmsd5A6BfQC": {
       "author_pub_id": "N4NNsRMAAAAJ:mVmsd5A6BfQC",
@@ -142,7 +142,7 @@
         "pub_year": "2026"
       },
       "filled": false,
-      "num_citations": 14
+      "num_citations": 15
     },
     "N4NNsRMAAAAJ:4DMP91E08xMC": {
       "author_pub_id": "N4NNsRMAAAAJ:4DMP91E08xMC",
@@ -214,21 +214,21 @@
         "pub_year": "2026"
       },
       "filled": false,
+      "num_citations": 5
+    },
+    "N4NNsRMAAAAJ:J_g5lzvAfSwC": {
+      "author_pub_id": "N4NNsRMAAAAJ:J_g5lzvAfSwC",
+      "bib": {
+        "title": "Osreward: Instituting standardized evaluation for cross-platform computer-use reward models",
+        "pub_year": "2026"
+      },
+      "filled": false,
       "num_citations": 4
     },
     "N4NNsRMAAAAJ:70eg2SAEIzsC": {
       "author_pub_id": "N4NNsRMAAAAJ:70eg2SAEIzsC",
       "bib": {
         "title": "Openmobile-2: Building versatile mobile agents with scalable environments and app-native tools",
-        "pub_year": "2026"
-      },
-      "filled": false,
-      "num_citations": 3
-    },
-    "N4NNsRMAAAAJ:J_g5lzvAfSwC": {
-      "author_pub_id": "N4NNsRMAAAAJ:J_g5lzvAfSwC",
-      "bib": {
-        "title": "Osreward: Instituting standardized evaluation for cross-platform computer-use reward models",
         "pub_year": "2026"
       },
       "filled": false,
@@ -283,5 +283,5 @@
   "publications_complete": true,
   "source": "Google Scholar",
   "source_url": "https://scholar.google.com/citations?user=N4NNsRMAAAAJ&hl=en",
-  "updated": "2026-12-17T02:29:17+08:00"
+  "updated": "2026-12-19T21:40:35+08:00"
 }
